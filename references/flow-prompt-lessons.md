@@ -212,3 +212,9 @@ Avoid: text, subtitles, logos, visible faces, modern clothing, fast movement.
 - Final prompt ✅: ...
 - Lesson: ... (if it's a new rule, add it to "Rules that work")
 ```
+
+### 2026-11-29 · Reel "St Pancras was built for beer" (hidden story, St Pancras)
+- **First prompts:** v1 in `content-plan/daily/2026-11-29-improved.md`, written from Kate's screenshots but with short descriptions.
+- **What went wrong (Kate's clips vs real screenshots):** good quality, wrong details. Walkway: horizontal stripes and a white plaster ceiling instead of alternating brick/stone blocks and a dark brick vault. Clock: Roman numerals on a brick gable instead of a diamond-marker clock hanging on a blue iron glass screen. King's Cross: one thin vase-shaped column.
+- **Correction (v2):** each detail described exactly where it sits (`hanging on this glass screen`, `the vaulted ceiling also dark red-brown brick, not white`), how the pattern is built (`a block of red bricks, then one stone block`), and the wrong v1 looks added to the Avoid line (`horizontal stripes, white ceiling, Roman numerals, clock fixed on a brick wall`).
+- **Lesson:** for real places, say **where** each object is fixed and **what the pattern is made of**, not just its name. After each generated clip, compare it side by side with the real photo and put every difference in the Avoid line.
