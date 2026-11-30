@@ -205,7 +205,10 @@ Avoid: text, subtitles, logos, visible faces, modern clothing, fast movement.
 ### 2026-11-30 · Reel "Oxford is older than…" (hidden story, Radcliffe Camera, Oxford)
 - **Prompts:** `content-plan/daily/2026-11-30-improved.md` (v1). New: a **Gemini cover** of the building used as the **start frame** of clip 01, so the cover and frame 1 match and the place is recognisable in 1s (Kate's rule for this reel).
 - **v1 written without real photos** (reference sites blocked from this session). Kate to send 2–3 real photos; compare clip 01 side by side and put every difference in the Avoid line (St Pancras lesson).
-- Kate: tell me how each clip did, and I'll add the details.
+- **Result v1 (Kate, 14:33):** clip 01 was a believable round domed building but **not the Radcliffe Camera**: statues on the balustrades, flat pilasters, a tall dome with dormers, a cathedral spire and a huge Gothic tower right behind it. The skyline spare put the dome on a **Gothic** building and added a **crane**. Clip 04 (bicycles) was good: kept.
+- **Cause:** a unique famous building again (rule 14), camera too close and low, and "towers behind" made Flow put big cathedral towers next to it.
+- **Correction (v2):** a real free stock clip first (Pexels/Pixabay, licence checked); otherwise a **high, distant aerial** like the real photos, the real parts (rusticated base, paired round columns, urns, small round windows in the dome) and every v1 mistake in Avoid (`statues on the balustrade, dormer windows, cathedral spire close behind, cranes`). Kate wanted the inside too: clip 02 became the library interior from her photos.
+- **Lesson:** for a famous building, use **real footage** when it exists; Flow is for the past and for interiors. Write `cranes` in the Avoid line of every skyline.
 
 ### New entry template
 ```
