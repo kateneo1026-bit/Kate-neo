@@ -202,6 +202,11 @@ Avoid: text, subtitles, logos, visible faces, modern clothing, fast movement.
 - **Correction:** clip 1 and its spare rewritten from the photos (`content-plan/prompts/2026-11-28-leadenhall.md`); wrong looks added to the Avoid line (pointed Gothic arches, green ironwork, lettering on the frieze).
 - **Lesson:** text descriptions of a place are not enough (rule 7 confirmed). Ask Kate for 2 photos **before** writing the prompt, and use other creators' photos only to describe the place in words, never as an ingredient.
 
+### 2026-11-30 · Reel "Oxford is older than…" (hidden story, Radcliffe Camera, Oxford)
+- **Prompts:** `content-plan/daily/2026-11-30-improved.md` (v1). New: a **Gemini cover** of the building used as the **start frame** of clip 01, so the cover and frame 1 match and the place is recognisable in 1s (Kate's rule for this reel).
+- **v1 written without real photos** (reference sites blocked from this session). Kate to send 2–3 real photos; compare clip 01 side by side and put every difference in the Avoid line (St Pancras lesson).
+- Kate: tell me how each clip did, and I'll add the details.
+
 ### New entry template
 ```
 ### YYYY-MM-DD · Reel "[hook]" ([lifestyle / hidden story])
