@@ -209,6 +209,8 @@ Avoid: text, subtitles, logos, visible faces, modern clothing, fast movement.
 - **Cause:** a unique famous building again (rule 14), camera too close and low, and "towers behind" made Flow put big cathedral towers next to it.
 - **Correction (v2):** a real free stock clip first (Pexels/Pixabay, licence checked); otherwise a **high, distant aerial** like the real photos, the real parts (rusticated base, paired round columns, urns, small round windows in the dome) and every v1 mistake in Avoid (`statues on the balustrade, dormer windows, cathedral spire close behind, cranes`). Kate wanted the inside too: clip 02 became the library interior from her photos.
 - **Lesson:** for a famous building, use **real footage** when it exists; Flow is for the past and for interiors. Write `cranes` in the Avoid line of every skyline.
+- **v2 result (15:26):** the **Gemini image** of the Radcliffe Camera was right (paired columns, urns, round dome windows, lawn and railings, All Souls towers further back) ✅. A Flow clip made **without** that start frame went wrong again (porthole windows at the base, cathedral towers). Library interior ✅ but with **2 green exit signs**: add `exit signs, emergency signs` to the Avoid line of every interior. Scholars ✅, bicycles ✅.
+- **Lesson:** for a landmark, **get it right in Gemini first, then animate that image** (Frames to Video). Text-only Flow prompts don't hold the shape.
 
 ### New entry template
 ```
