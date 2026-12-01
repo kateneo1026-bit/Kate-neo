@@ -73,3 +73,7 @@ The examples are templates. Check every fact before you post.
 
 ## Pop culture + a real UK place (added 27 Nov, from the big travel reels)
 34. **"London's real [famous film or book place] [impossible fact]."** e.g. "London's real Diagon Alley hides a Roman ruin in a barber's basement." The fiction gives people the reason to send it; the real place passes the go-there test. See `reviews/competitors-2026-11-27.md`.
+
+## What the data says (1 Dec)
+- **Famous place + a fact people already know = likes, not sends** (Oxford "older than the Aztecs": 3.9% likes, 1 send). Before using a hook, ask: *"Have I seen this fact as a meme?"* If yes, find the deeper layer.
+- **A UK-only joke in the CTA** ("someone who calls it scraggly") keeps the test group British.

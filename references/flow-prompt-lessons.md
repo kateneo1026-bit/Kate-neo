@@ -212,6 +212,9 @@ Avoid: text, subtitles, logos, visible faces, modern clothing, fast movement.
 - **v2 result (15:26):** the **Gemini image** of the Radcliffe Camera was right (paired columns, urns, round dome windows, lawn and railings, All Souls towers further back) ✅. A Flow clip made **without** that start frame went wrong again (porthole windows at the base, cathedral towers). Library interior ✅ but with **2 green exit signs**: add `exit signs, emergency signs` to the Avoid line of every interior. Scholars ✅, bicycles ✅.
 - **Lesson:** for a landmark, **get it right in Gemini first, then animate that image** (Frames to Video). Text-only Flow prompts don't hold the shape.
 
+- **Posted result (1 Dec, ~19h):** 192 views, skip 48.4% ("lower"), 9s average on 20s, like rate 3.9% ("higher"), but only 1 send, 1 save, 0 follows. UK 40%. The Gemini-first landmark clip held viewers; the **topic** limited sends (the Aztec fact is a well-known meme).
+- **Lesson (topic, not Flow):** a famous place gets the view; only a fact that's **new** to the viewer gets the send. Every reel also needs a 📍 how-to-go end card to give a reason to save.
+
 ### New entry template
 ```
 ### YYYY-MM-DD · Reel "[hook]" ([lifestyle / hidden story])
