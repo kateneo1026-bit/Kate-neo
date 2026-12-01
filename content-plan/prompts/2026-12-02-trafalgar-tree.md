@@ -116,6 +116,28 @@ Avoid: baubles, tinsel, coloured lights, a big star, blown-out bulbs, people, fa
 
 **Credit plan:** Gemini image → clip 01 → 02 → 03 → 04 (5 credits of runs + 1–2 re-runs).
 
+---
+
+## ✅ Check of Kate's clips 02–04 (1 Dec, 15:18–15:21)
+
+| Clip | Good | Wrong | Verdict |
+|---|---|---|---|
+| **02 boat** | Bright, peeling blue boat, grey sea, coastline, ropes. Reads "trees crossing the sea" in 1s | The trees **stand upright, planted through holes in the deck** (asked: lying tied down). A smoking **engine** bottom right | ✅ **Use it.** Zoom ~115% in CapCut and move the frame up-left to cut the engine and smoke. Re-run only if you have credits (v2 below) |
+| **03 wartime room** | Excellent: taped window, wireless, steaming tea, newspaper, clock, spruce in a bucket | Tiny garbled text on the radio dial; the tape looks a bit see-through over the top of the tree | ✅ **Keep.** Zoom ~110% from the bottom so the radio dial is less sharp. Good as Wednesday's midday story too |
+| **04 lights** | Spruce, bright sky, a clock tower and a column top behind = Trafalgar Square feel | **Big Edison bulbs on horizontal garlands** (festoon lights, like a café terrace). The real tree has **tiny bulbs on vertical strings**, and the caption says "the lights hang straight down" | ❌ **Re-run once with v2 below** (round 2 of 2). If it fails: use a 3s slice of clip 01 (spare) |
+
+### Clip 04 v2 · the Norwegian lights
+```
+Vertical 9:16 realistic travel video, looks filmed on a good phone camera, photorealistic, sharp focus on the subject, true-to-life colours, gentle warm white balance, soft natural contrast, well exposed with open shadows. Locked-off camera, 50mm at f/4, looking up. A close-up of the dense dark-green branches of a very tall, narrow Norway spruce outdoors in late afternoon. The only decoration: many tiny warm-white fairy-light bulbs, each the size of a fingertip, on thin dark wires that hang straight down vertically from the top of the tree to the bottom, in parallel lines about a hand apart, like a curtain of light; the bulbs glow softly, not blown out. The branches sway gently in the wind from the first second. Behind, softly out of focus but recognisable: on the left, a tall slender white stone church steeple with a round clock and a pointed spire above it; on the right, the top of a tall fluted grey stone column with a Corinthian top and a small dark statue standing on it. Pale grey-white sky. The lower third (dark branches) stays calm for text. Colour palette: spruce green, warm white, pale stone, soft grey.
+Audio: city murmur, fountain water, a few people chatting far away without words. No music, no speech.
+Avoid: festoon lights, big bulbs, Edison bulbs, large glass bulbs, horizontal garlands, swags of lights, draped strings, baubles, tinsel, coloured lights, blown-out bulbs, people, faces, text, letters, numbers, signs, logos, watermarks, cranes, film grain, dust, specks, flickering image, fast camera movement, dark underexposed image, crushed blacks, orange-and-teal colour grade, oversaturated colours, cyan or bright blue sky, heavy bokeh, HDR look.
+```
+
+### Clip 02 v2 (optional, only if you want the trees lying down)
+Same prompt as clip 02, but replace the trees sentence with:
+`Two young Norway spruce trees, about two metres tall, lie flat on their sides along the deck, trunks pointing to the bow, tied down with thick rope; their branches tremble in the wind from the first second.`
+and add to Avoid: `trees standing upright, trees growing out of the deck, holes in the deck, engine, smoke, exhaust`.
+
 ## 🎙️ Voiceover · ElevenLabs (voice "Kate · Hidden London", settings in `references/voice-kate.md`)
 ~60 words ≈ 22s at speed 0.95 (trim pauses if it runs long).
 ```

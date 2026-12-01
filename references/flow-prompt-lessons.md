@@ -220,6 +220,9 @@ Avoid: text, subtitles, logos, visible faces, modern clothing, fast movement.
 - **What went wrong (before any credits were spent):** Kate's 3 real photos showed the tree has **a small star on top**, it's **very narrow, almost a column**, and from the classic daytime angle **Nelson's Column is on the right with lions, the fountain on the left**. A crane was also in the real photo.
 - **Correction (v2):** prompt rewritten from the photos, with one angle (rule 16), "full triangular cone-shaped tree" and "a column on the left" in Avoid. Rule 7 confirmed again: my notes had 3 mistakes in one clip.
 
+- **Clips 02–04 (Kate, 15:18–15:21):** 03 (wartime room: taped window, wireless, tea steam) worked first time ✅. 02: trees asked "lying tied down on the deck" came out **standing upright through holes in the deck** + a smoking engine; usable with a crop. 04: "simple bulbs on thin wires hanging straight down" gave **big Edison bulbs on horizontal garlands** (festoon lights).
+- **Lessons:** Flow stands long objects upright: say `lie flat on their sides, trunks pointing to the bow` and Avoid `standing upright, growing out of the deck`. For lights, give the **size** (`tiny, the size of a fingertip`), the **direction** (`vertical lines, like a curtain`) and Avoid `festoon lights, Edison bulbs, horizontal garlands` (rule: describe what *is* there, plus proportions).
+
 ### New entry template
 ```
 ### YYYY-MM-DD · Reel "[hook]" ([lifestyle / hidden story])
