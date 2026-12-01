@@ -23,3 +23,11 @@ From 6 screenshots Kate sent on 27 Nov. These are big global accounts, so the nu
 - **Title style:** a small serif title + 📍 the place name, on a soft dark band (Flow rule 21).
 - **Film real places yourself** (faceless: the place only, no people as the subject). Use Flow only for the past.
 - Then/now suits Flow well: past scenes in Flow, today in your own footage.
+
+## 1 Dec · Trafalgar Square tree (Kate's screenshots, TikTok)
+| Video | Likes | Shares | Saves | Why |
+|---|---|---|---|---|
+| "POV: You waited 1h30 to see the London Christmas Tree lights switch on" · caption "Could this be any more disappointing? 😅" | 1.2M | **100.2K** | 45.4K | A **shared joke** everyone recognises (the "disappointing" tree) |
+| "Iconic Norwegian spruce arrives in London" (daytime, news) | 46.9K | 3.6K | 2.4K | Plain news, far fewer shares |
+
+👉 A meme people already share + a fact they don't know = our send formula. Used for Hidden London No. 5.

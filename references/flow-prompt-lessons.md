@@ -215,6 +215,11 @@ Avoid: text, subtitles, logos, visible faces, modern clothing, fast movement.
 - **Posted result (1 Dec, ~19h):** 192 views, skip 48.4% ("lower"), 9s average on 20s, like rate 3.9% ("higher"), but only 1 send, 1 save, 0 follows. UK 40%. The Gemini-first landmark clip held viewers; the **topic** limited sends (the Aztec fact is a well-known meme).
 - **Lesson (topic, not Flow):** a famous place gets the view; only a fact that's **new** to the viewer gets the send. Every reel also needs a 📍 how-to-go end card to give a reason to save.
 
+### 2026-12-02 · Reel "London's 'disappointing' tree… was smuggled." (prep, Trafalgar Square)
+- **First prompt (clip 01 v1):** written from my notes: column on the left, fountain on the right, "a star on top" in the Avoid line.
+- **What went wrong (before any credits were spent):** Kate's 3 real photos showed the tree has **a small star on top**, it's **very narrow, almost a column**, and from the classic daytime angle **Nelson's Column is on the right with lions, the fountain on the left**. A crane was also in the real photo.
+- **Correction (v2):** prompt rewritten from the photos, with one angle (rule 16), "full triangular cone-shaped tree" and "a column on the left" in Avoid. Rule 7 confirmed again: my notes had 3 mistakes in one clip.
+
 ### New entry template
 ```
 ### YYYY-MM-DD · Reel "[hook]" ([lifestyle / hidden story])

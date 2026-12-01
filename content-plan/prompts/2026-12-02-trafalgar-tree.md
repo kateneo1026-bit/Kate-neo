@@ -1,13 +1,15 @@
-# Wed 2 Dec 2026 · Hidden London No. 5 · "London's tree was smuggled."
+# Wed 2 Dec 2026 · Hidden London No. 5 · "The 'disappointing' tree was smuggled."
 
 | | |
 |---|---|
 | **Post** | Reel, ~20s, 4 clips · **19:30 UK** (the day before the lights go on) |
-| **Hook on screen** | **London's tree was smuggled.** (4 words · formula 32) |
+| **Hook on screen** | 0–2s **London's "disappointing" tree…** · 2–4s **…was smuggled.** (formula 32 · v2, 1 Dec) |
 | **Frame 1** | The tree in Trafalgar Square with Nelson's Column beside it: known in 1 second |
 | **Send reason** | Every Londoner knows the "scraggly" tree; almost nobody knows the first one was smuggled out of occupied Norway in wartime |
-| **CTA** | Send this to someone who calls it scraggly. |
+| **CTA** | Send this to someone who called it disappointing. |
 | **Go-there** | Trafalgar Square · free · lights on Thu 3 Dec, ~6pm [check] · Charing Cross |
+
+**v2 hook (from Kate's TikTok screenshot, 1 Dec):** the most-shared London tree video (1.2M likes, **100K shares**, 45K saves) is a joke: *"Could this be any more disappointing?"*. Everyone already knows the meme, so we open on it and add the layer nobody knows: it's a wartime thank-you. Known meme → new fact = the send.
 
 **Why this topic (from the 1 Dec review):** famous place in 1s (St Pancras, Leadenhall) + a fact Londoners *don't* know (Oxford's Aztec fact was too well known) + a 📍 reason to go this week + a UK-only joke so the test group stays British.
 
@@ -24,25 +26,25 @@ Sources: [Londonist](https://londonist.com/london/christmas-in-london/trafalgar-
 
 | # | Time | Clip | Text on screen (CapCut, serif, soft dark band) | Voiceover |
 |---|---|---|---|---|
-| 01 | 0–4s | The tree in Trafalgar Square, Nelson's Column beside it (real stock clip **or** Gemini → Flow) | 0–2s **London's tree was smuggled.** · 2–4s **…out of occupied Norway.** | *London's Christmas tree… was once smuggled.* |
+| 01 | 0–4s | The tree in Trafalgar Square, Nelson's Column beside it (real stock clip **or** Gemini → Flow) | 0–2s **London's "disappointing" tree…** · 2–4s **…was smuggled.** | *Everyone says London's Christmas tree is disappointing. But it was once smuggled.* |
 | 02 | 4–9s | 1942: a small wooden fishing boat on a grey North Sea, two spruce trees tied on deck | **1942** | *In 1942, a Norwegian commando slipped trees out of occupied Norway, for his king in exile here in London.* |
 | 03 | 9–14s | A spruce in a wartime London room, paper tape criss-crossed on the window | **a thank-you** | *After the war, Oslo kept the promise. A tree every year, since 1947.* |
-| 04 | 14–20s | Today: close-up of the spruce, white lights hanging straight down, the square softly behind | **📍 Trafalgar Square · lights on Thu 3 Dec · free** | *The lights go on this Thursday. Send this to someone who calls it scraggly.* |
+| 04 | 14–20s | Today: close-up of the spruce, white lights hanging straight down, the square softly behind | **📍 Trafalgar Square · lights on Thu 3 Dec · free** | *It was never meant to be fancy. It's a thank-you. Lights on this Thursday. Send this to someone who called it disappointing.* |
 
 **Second reveal at ~9s:** "for his king in exile… a thank-you" keeps the middle.
 **Text placement:** lower third, on the paving or the dark sea, never on the sky (rule 21).
 
 ## Caption
 ```
-London's Christmas tree was once smuggled out of occupied Norway 🌲 Hidden London · No. 5
+Everyone calls London's Christmas tree disappointing. It was once smuggled out of occupied Norway 🌲 Hidden London · No. 5
 
 In 1942, a Norwegian commando brought spruce trees to London for King Haakon, who was living here in exile.
 Since 1947, Oslo has sent a tree to Trafalgar Square every single year, to say thank you.
-That's why the lights hang straight down: the Norwegian way.
+It was never meant to be fancy: the lights hang straight down, the Norwegian way.
 
 📍 Trafalgar Square · free · lights on Thursday 3 December
 🚇 Charing Cross
-Send this to someone who calls it scraggly 🎄
+Send this to someone who called it disappointing 🎄
 Scenes reimagined with AI.
 ```
 **Hashtags:** #trafalgarsquare #christmasinlondon #hiddenlondon #londonhistory #londonchristmas #freelondon #norway #londonsecrets
@@ -55,24 +57,28 @@ Scenes reimagined with AI.
 ### Option A (best): real footage
 Search **Pexels** or **Pixabay** for *"Trafalgar Square Christmas tree"* or *"Trafalgar Square"*. Check the licence on the page, crop to 9:16 in CapCut, use 4s. Real footage beat AI on Leadenhall.
 
-### Option B: Gemini start frame → Flow (Frames to Video)
-⚠️ **Rule 7:** I wrote this from my notes, not from photos. **Before you run it, send me 2–3 real photos** (Google Images: "Trafalgar Square Christmas tree"). Then compare the Gemini image with them before animating.
+### Option B: Gemini start frame → Flow (Frames to Video) · v2 from Kate's 3 real photos (1 Dec, 14:49–14:58)
+Photos used **only to describe in words** (St Martin-in-the-Fields site + 2 TikToks). Never as ingredients or in the reel.
 
-**Real-photo check (from notes, to confirm):**
-| Real detail | In the prompt |
-|---|---|
-| A tall, slim Norway spruce, a bit uneven ("scraggly") | ✅ |
-| Only white lights, in **vertical strings**; no baubles, no tinsel | ✅ + Avoid |
-| **Nelson's Column** beside it: tall pale granite column, a figure on top, four bronze lions at the base | ✅ (column only, lions small) |
-| Behind: the **National Gallery**, a long pale stone front with a columned portico and a small dome | ✅ |
-| Grey paving, a stone fountain basin | ✅ |
-| ❌ Not there: coloured lights, a big star, a second column, a glass building, cranes | Avoid |
+**Real-photo check (v1 notes → what the photos show):**
+| Real detail (photos) | v1 (my notes) | v2 prompt |
+|---|---|---|
+| Very **tall, narrow, almost columnar** spruce, thin sparse branches, dark green | "slim, a bit uneven" | ✅ "very tall and narrow, like a green column, sparse thin branches" |
+| Lights: **dense warm-white bulbs in vertical strings**, top to bottom, **a small star on top** | ❌ I had "a star on top" in Avoid | ✅ small simple star; Avoid only *big* star |
+| **Nelson's Column on the right**: fluted grey column, Corinthian top, statue above the frame, **bronze lions** on the base | column on the left | ✅ angle of the daytime TikTok |
+| **Fountain basin on the left**, bronze figure in the water | fountain on the right | ✅ |
+| Behind: **cream stone buildings** (a curved corner building with flags on the left, a darker stone building behind the lions) | National Gallery behind the tree | ✅ v2 uses the TikTok angle |
+| (Other angle) National Gallery portico + dome on the left, **white steeple of St Martin-in-the-Fields** on the right | – | used in clip 04's background |
+| Wet grey paving, stone balustrade and steps in the foreground | – | ✅ calm lower third for text |
+| A **crane** at the right edge | – | Avoid: cranes |
+| ❌ Not there: baubles, tinsel, coloured lights, a full cone shape | – | Avoid |
 
-**Gemini image:**
+**Gemini image (v2):**
 ```
-Vertical 9:16 (1080×1920) realistic travel photo, looks taken on a good phone camera, photorealistic, sharp detail, true-to-life colours, gentle warm white balance, soft natural contrast, well exposed with open shadows and visible detail. Trafalgar Square in London in early December, late afternoon, soft overcast light, pale grey-white sky. Camera at standing height on the south side of the square, looking north. Described from the bottom up: wide pale grey stone paving, calm and empty in the lower third; the low round stone basin of a fountain on the right; in the centre, a tall slim Norway spruce Christmas tree, a little uneven, decorated only with simple warm-white lights hanging in straight vertical strings from top to bottom, glowing softly, not blown out; on the left, the tall pale granite column of Nelson's Column rising out of the top of the frame, with a small bronze lion on its base; behind the tree, softly out of focus, the long pale stone front of the National Gallery with a columned portico and a small dome. Colour palette: deep spruce green, warm white lights, pale stone, soft grey.
-Avoid: coloured lights, baubles, tinsel, a star on top, a second column, statues on the tree, red buses close up, crowds, people, faces, cranes, scaffolding, modern glass buildings, text, letters, numbers, signs, logos, watermarks, cyan or bright blue sky, dark underexposed image, orange-and-teal colour grade, oversaturated colours, HDR look.
+Vertical 9:16 (1080×1920) realistic travel photo, looks taken on a good phone camera, photorealistic, sharp detail, true-to-life colours, gentle warm white balance, soft natural contrast, well exposed with open shadows and visible detail. Trafalgar Square in London on an early December afternoon after rain, soft overcast light, pale grey-white sky. Camera at standing height at the south-west of the square, behind a low stone balustrade. Described from the bottom up: wet pale grey stone paving with soft reflections, calm and empty in the lower third; on the left, the low round stone basin of a fountain with a dark bronze figure in the water; in the centre-left, a very tall and narrow Norway spruce, almost like a green column, with sparse thin dark-green branches, decorated only with dense warm-white bulbs hanging in straight vertical strings from top to bottom and a small simple star on top, the lights glowing softly, not blown out; on the right, Nelson's Column: a tall fluted grey stone column with a Corinthian top rising out of the top of the frame, on a square stone base with large dark bronze lions lying at its corners; behind, cream stone buildings, a curved corner building with tall windows and flags on its roof on the left. Colour palette: deep spruce green, warm white lights, pale stone, wet grey, soft grey sky.
+Avoid: a full triangular cone-shaped tree, baubles, tinsel, coloured lights, a big star, a second column, a column on the left, statues on the tree, crowds, people, faces, red buses close up, cranes, scaffolding, modern glass buildings, text, letters, numbers, signs, logos, watermarks, cyan or bright blue sky, dark underexposed image, orange-and-teal colour grade, oversaturated colours, HDR look.
 ```
+**Check before animating:** column on the right with lions, fountain on the left, narrow tree with vertical lights. If the column or lions look wrong, crop them to the right edge in CapCut rather than re-running.
 
 **Flow (Frames to Video, start frame = that image):**
 ```
@@ -102,21 +108,21 @@ Avoid: readable text or headlines, letters, numbers, people, hands, faces, silho
 
 ## Clip 04 · today: the Norwegian lights
 ```
-Vertical 9:16 realistic travel video, looks filmed on a good phone camera, photorealistic, sharp focus on the subject, true-to-life colours, gentle warm white balance, soft natural contrast, well exposed with open shadows. Locked-off camera, 50mm at f/4, looking slightly up. A close-up of the dense green branches of a tall Norway spruce outdoors in early evening, decorated only with simple warm-white bulbs on thin wires hanging in straight vertical lines, glowing softly, not blown out; the branches sway gently in the wind from the first second. Behind, softly out of focus but recognisable, pale stone classical buildings and the top of a tall stone column, pale grey-white sky with the last daylight. The lower third (dark branches) stays calm for text. Colour palette: spruce green, warm white, pale stone, soft grey.
+Vertical 9:16 realistic travel video, looks filmed on a good phone camera, photorealistic, sharp focus on the subject, true-to-life colours, gentle warm white balance, soft natural contrast, well exposed with open shadows. Locked-off camera, 50mm at f/4, looking slightly up. A close-up of the dense green branches of a tall Norway spruce outdoors in early evening, decorated only with simple warm-white bulbs on thin wires hanging in straight vertical lines, glowing softly, not blown out; the branches sway gently in the wind from the first second. Behind, softly out of focus but recognisable, the white stone steeple of a classical church with a clock, and the top of a tall fluted stone column, pale grey-white sky with the last daylight. The lower third (dark branches) stays calm for text. Colour palette: spruce green, warm white, pale stone, soft grey.
 Audio: city murmur, fountain water, a few people chatting far away without words. No music, no speech.
-Avoid: baubles, tinsel, coloured lights, a star, blown-out bulbs, people, faces, text, letters, numbers, signs, logos, watermarks, cranes, film grain, dust, specks, flickering image, fast camera movement, dark underexposed image, crushed blacks, orange-and-teal colour grade, oversaturated colours, cyan or bright blue sky, heavy bokeh, HDR look.
+Avoid: baubles, tinsel, coloured lights, a big star, blown-out bulbs, people, faces, text, letters, numbers, signs, logos, watermarks, cranes, film grain, dust, specks, flickering image, fast camera movement, dark underexposed image, crushed blacks, orange-and-teal colour grade, oversaturated colours, cyan or bright blue sky, heavy bokeh, HDR look.
 ```
 **Spare:** reuse a 3s slice of clip 01 with a slow CapCut zoom.
 
 **Credit plan:** Gemini image → clip 01 → 02 → 03 → 04 (5 credits of runs + 1–2 re-runs).
 
 ## 🎙️ Voiceover · ElevenLabs (voice "Kate · Hidden London", settings in `references/voice-kate.md`)
-~45 words ≈ 20s at speed 0.90.
+~60 words ≈ 22s at speed 0.95 (trim pauses if it runs long).
 ```
-London's Christmas tree... <break time="0.5s" /> was once smuggled. <break time="0.8s" />
+Everyone says London's Christmas tree is disappointing. <break time="0.6s" /> But it was once... smuggled. <break time="0.8s" />
 In nineteen forty-two, a Norwegian commando slipped trees out of occupied Norway, for his king in exile, here in London. <break time="0.7s" />
 After the war, Oslo kept saying thank you. A tree every year, since nineteen forty-seven. <break time="0.7s" />
-The lights go on this Thursday. Send this to someone who calls it scraggly.
+It was never meant to be fancy. It's a thank-you. <break time="0.5s" /> Lights on this Thursday. Send this to someone who called it disappointing.
 ```
 
 ## After posting
