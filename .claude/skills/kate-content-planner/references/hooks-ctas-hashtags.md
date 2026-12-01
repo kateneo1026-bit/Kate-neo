@@ -12,6 +12,8 @@
 | Warning | "Don't [common action] before you know this." | "Don't book a Christmas market trip before watching this." |
 | POV | "POV: you finally found the [hidden place]." | "POV: the café behind the bookshop door." |
 | Secret + famous name (**proven 19 Nov**: best watch time) | "A [king/writer/queen] had a secret [door/room/table] in this [place]." | "A king had a secret door built in this London restaurant." |
+| Pop culture → hidden history (**proven 28 Nov**: 1,085 reach, 13 saves, 9 shares) | "London's real [film place] hides a [historic thing] in a [ordinary place]." | "London's real Diagon Alley hides a Roman ruin in a barber's basement." |
+| Built for something else (**proven 29 Nov**: 843 reach, 6 saves) | "[Famous place]: built for [unexpected thing]." | "St Pancras: built for beer." |
 | The story may not be true | "This [famous thing]'s [founder/origin] may never have existed." | "This Bath bun's famous baker may never have existed." |
 
 **Never open with a diary line** ("6:40 a.m. …", "My Sunday…"): 82% skipped it (review 24 Nov).
@@ -21,7 +23,7 @@ First frame must *show* the strangeness (a lit window, a knock on a door, a cand
 ## CTA bank (one per post, rotate)
 - **Comment keyword (main):** "Comment **WORD** and I'll send you [the list / the route / the hotels]."
 - **Save:** "Save this for [December / your next rainy Sunday]."
-- **Share:** "Send this to the person you'd go with."
+- **Share (proven: 9 shares on Leadenhall):** "Send this to a [specific person: Harry Potter fan / London lover / someone who needs a quiet place]." Always name a specific type of person.
 - **Follow (open loop):** "Hidden Story No. 4 tomorrow. Follow so you don't miss it."
 - **Bio number:** "It's number 3 in my bio."
 - **Tribe:** "Tell me your one small ritual; I'm collecting them for The Quiet Club."

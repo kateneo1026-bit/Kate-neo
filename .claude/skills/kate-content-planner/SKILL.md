@@ -43,7 +43,9 @@ Before writing anything, read the reference files you need:
    3 Stories every day (21 Stories).** Never add or remove feed posts. Default calendar:
    | Wed | Thu | Fri | Sat | Sun | Mon | Tue |
    |---|---|---|---|---|---|---|
-   | Reel 1 | Reel 2 | Stories only | Reel 3 | Reel 4 | Carousel | Stories only (recap + next-week teaser) |
+   | Reel: Hidden London | Carousel | Reel: Hidden London | Stories only | Reel: Hidden Europe / tradition | Reel: Hidden London | Stories only (recap + next-week teaser) |
+   (Since 1 Dec 2026: this matches the user's public promise "a new hidden London place every
+   Monday, Wednesday and Friday". The carousel goes the day after a strong reel.)
    Move a post to another day only for a real date (an event, Black Friday, a bank holiday).
    **Pillars:** the 4 Reels + 1 Carousel cover the five pillars (one each when possible). If a
    pillar doesn't fit, cover it with a 3-frame Stories mini-guide on a Stories-only day.

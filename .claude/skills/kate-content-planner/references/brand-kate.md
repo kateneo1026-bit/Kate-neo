@@ -48,7 +48,13 @@ Reel for hidden tables (3), Reel for helpful home (4), Carousel for a guide (5).
 but keep at least 1 travel and 1 home Reel every week.
 
 ## Recurring series (create habit and anticipation)
-- **"Hidden Story No. X"**: the story behind a place, object or tradition. Number them, because numbers make people want to collect them all.
+- **MAIN SERIES (the user's own, proven Nov 2026): "Hidden London · No. X"** (Mon/Wed/Fri) and **"Hidden Europe · No. X"**
+  (once a week). Always continue the numbering from the last published post. Formula that won (Leadenhall, 1,085 reach,
+  13 saves, 9 shares): **famous thing / pop culture → the hidden real history → how to visit (📍 · 🚇 · free/price ·
+  best time) → "Send this to a [type of person]"**. Every caption that uses AI history scenes ends with
+  *"Scenes reimagined with AI."*
+- Kate's lifestyle (routines, the brown flat, the window) is the **visual wrapper and Story content**, not the main reel series.
+- **"Hidden Story No. X"**: older name; use the Hidden London/Europe numbering instead.
 - **"Quiet Mornings"**: routine reels, same opening shot every time (kettle + window).
 - **"The Brown Edit"**: home and decor finds, once a week.
 - **"Kate's Sunday Reset"**: Sunday evening, calm, practical.

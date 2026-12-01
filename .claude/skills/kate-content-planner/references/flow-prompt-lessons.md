@@ -127,4 +127,6 @@ If people appear in the background, write `blurred people with umbrellas walking
 | 2026-11-24 | Weekly review (Metricool) | Diary-style first frame ("6:40 a.m.") = 82% skipped in 3 s. Even ambient loops need a strange, factual hook on frame 1 and motion from the first second | Testing (test again 25 Nov) |
 | 2026-11-24 | Weekly review | "Secret + famous person + real place you can book" (Rules reel) = best watch time (7.8 s) and the only save | Testing |
 | 2026-11-24 | Weekly review | 4-clip story reel (Stir-up) kept people in the first 3 s (52% skip) but lost them after. Aim for ~20 s and reveal the answer by second 8 | Testing |
+| 2026-12-01 | Weekly review | Carousel reached 7 people (~15 followers): carousels barely reach non-followers on a small account. Post the carousel the day after the strongest reel, with music, strongest hook on slide 1 | Testing |
+| 2026-12-01 | Weekly review | Reels with a famous hook + hidden history + practical visit line + "send this to a [person]" got 843–1,085 reach and real saves/shares; a moving story with no visit info (Notre-Dame bees) got hold but 0 saves | Testing (strong) |
 

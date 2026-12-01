@@ -11,6 +11,11 @@
 | Home & decor | Amazon Associates UK, LTK, Awin (Dunelm, Oliver Bonas, H&M Home, La Redoute, etc.: check what is live), Etsy via Awin | The Brown Edit, routines |
 | Guides | Your own free guide (lead magnet) + all of the above | Collect emails/DMs for the tribe |
 
+**Free places (most Hidden London posts):** there's nothing to sell directly, so use a **lead magnet**:
+"Comment **MAP** for my free Hidden London map". The auto-DM sends the map (a simple Google My Maps list) plus
+2–3 labelled affiliate links (walking tours on GetYourGuide/Viator, hotels for visitors on Booking.com, Eurostar/Trainline).
+For bookable places (tickets, restaurants), use a place keyword instead (e.g. SILENT, BARI).
+
 **Link hub:** one link-in-bio page ("This week's hidden list") with **numbered** items that match each post.
 CTA can then say "It's number 3 in my bio".
 **Auto-DM:** ManyChat (or Instagram's own automation) so "comment WORD" sends the link.
