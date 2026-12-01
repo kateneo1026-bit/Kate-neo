@@ -133,6 +133,28 @@ Audio: city murmur, fountain water, a few people chatting far away without words
 Avoid: festoon lights, big bulbs, Edison bulbs, large glass bulbs, horizontal garlands, swags of lights, draped strings, baubles, tinsel, coloured lights, blown-out bulbs, people, faces, text, letters, numbers, signs, logos, watermarks, cranes, film grain, dust, specks, flickering image, fast camera movement, dark underexposed image, crushed blacks, orange-and-teal colour grade, oversaturated colours, cyan or bright blue sky, heavy bokeh, HDR look.
 ```
 
+### Clip 04 v3 · at night, like the real photo (Kate, 16:00)
+**v2 result:** ✅ the lights are right now (tiny bulbs on vertical strings). ❌ Daylight, and the background is wrong: a grey **Gothic** steeple instead of the white classical St Martin-in-the-Fields, and a **saint on a column** instead of Nelson.
+**Kate's choice:** night, like the real photo. This breaks rule 17 (bright first) on purpose: the lit tree at night *is* the real scene. Clip 04 is the end, not the hook, so the hook stays bright.
+**Real-photo check (St Martin-in-the-Fields photo, words only):**
+| Real (night) | In v3 |
+|---|---|
+| Deep night-blue sky | ✅ `deep night-blue sky, not cyan` |
+| Tree: very tall, narrow, covered top to bottom in dense warm-gold lights in vertical strings, small star on top | ✅ |
+| Right: **St Martin-in-the-Fields**: white stone tower, round clock, tall dark pointed spire; columned portico below, floodlit cream | ✅ |
+| Right, in front: a **bronze horse-and-rider statue** on a tall stone plinth | ✅ |
+| Left: **National Gallery**, floodlit cream stone, columns and a small dome | ✅ |
+| Front: dark water of the fountain basin with golden reflections | ✅ |
+| ❌ Edited in the photo: gold streaks, sparkles, stars in the sky | Avoid |
+| ❌ Crowds (faceless account) | Avoid |
+
+```
+Vertical 9:16 realistic travel video, looks filmed on a good phone camera at night, photorealistic, sharp detail, true-to-life colours, gentle warm white balance, soft natural contrast, the scene well lit by the tree lights and floodlights so every building keeps its detail. Trafalgar Square in London on a December night. Locked-off camera at standing height by the fountain, looking up at the tree, barely perceptible slow push-in, already moving at 0s. Described from the bottom up: the dark water of a round stone fountain basin in the lower third, with gentle ripples and golden reflections of the lights; in the centre, a very tall and narrow Norway spruce covered from top to bottom in tiny warm-gold fairy-light bulbs on thin wires hanging straight down in vertical lines, with a small simple star on top, the bulbs glowing softly and twinkling gently, not blown out; on the right, behind, the classical church of St Martin-in-the-Fields, floodlit in cream: a columned portico with a triangular pediment, above it a square white stone tower with a round clock and a tall dark pointed spire; in front of the church, a bronze statue of a man on a horse on a tall stone plinth; on the left, the long floodlit cream stone front of the National Gallery with columns and a small dome. Deep night-blue sky. Colour palette: warm gold lights, floodlit cream stone, deep night blue, dark water.
+Audio: fountain water, a soft city murmur, distant traffic. No music, no speech.
+Avoid: gold light streaks, sparkles, glitter, stars in the sky, lens flare, a Gothic church, a grey stone steeple, a saint statue on a column, festoon lights, big bulbs, horizontal garlands, coloured lights, a big star, crowds, people, faces, cranes, text, letters, numbers, signs, logos, watermarks, film grain, dust, specks, flickering, fast camera movement, crushed blacks, cyan or bright blue sky, purple sky, orange-and-teal colour grade, oversaturated colours, HDR look.
+```
+**Last try for clip 04.** If it fails: use v2 (lights are right), zoom ~120% on the lights so the wrong steeple and statue are cut out.
+
 ### Clip 02 v2 (optional, only if you want the trees lying down)
 Same prompt as clip 02, but replace the trees sentence with:
 `Two young Norway spruce trees, about two metres tall, lie flat on their sides along the deck, trunks pointing to the bow, tied down with thick rope; their branches tremble in the wind from the first second.`

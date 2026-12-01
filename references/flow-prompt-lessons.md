@@ -223,6 +223,8 @@ Avoid: text, subtitles, logos, visible faces, modern clothing, fast movement.
 - **Clips 02–04 (Kate, 15:18–15:21):** 03 (wartime room: taped window, wireless, tea steam) worked first time ✅. 02: trees asked "lying tied down on the deck" came out **standing upright through holes in the deck** + a smoking engine; usable with a crop. 04: "simple bulbs on thin wires hanging straight down" gave **big Edison bulbs on horizontal garlands** (festoon lights).
 - **Lessons:** Flow stands long objects upright: say `lie flat on their sides, trunks pointing to the bow` and Avoid `standing upright, growing out of the deck`. For lights, give the **size** (`tiny, the size of a fingertip`), the **direction** (`vertical lines, like a curtain`) and Avoid `festoon lights, Edison bulbs, horizontal garlands` (rule: describe what *is* there, plus proportions).
 
+- **Clip 04 v2 (16:00):** lights fixed ✅ (size + "vertical lines, like a curtain" worked). But the background became a generic Gothic steeple and a saint on a column: "a church steeple with a clock" and "a column with a statue" are too vague. **v3 (night, Kate's choice):** name the real building and its parts (`St Martin-in-the-Fields: columned portico, square white tower, round clock, tall dark pointed spire`), the horse-and-rider statue, and Avoid `Gothic church, saint statue on a column`. Night is allowed when the real scene is famous at night; write `deep night-blue sky, not cyan` + floodlights so buildings keep detail, and Avoid the photo's edited sparkles and streaks.
+
 ### New entry template
 ```
 ### YYYY-MM-DD · Reel "[hook]" ([lifestyle / hidden story])
