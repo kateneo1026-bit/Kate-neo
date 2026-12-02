@@ -137,7 +137,7 @@ If clip 1 fails twice → use the spare as frame 1 and change the hook text to *
 
 ---
 
-## Voiceover · ElevenLabs (saved voice "Kate · Hidden London", `references/voice-kate.md`)
+## Voiceover · ElevenLabs (saved voice "Kate", `references/voice-kate.md`)
 ```
 Monks who vowed to own nothing… <break time="0.6s" /> covered this church in gold.
 They wore rough brown robes. But inside their church, almost every surface is carved wood, covered in gold.

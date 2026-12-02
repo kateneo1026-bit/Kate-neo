@@ -1,7 +1,7 @@
 # Kate: brand bible
 
 ## Who Kate is
-- **Age:** 26. **Lives:** a small rented flat in London (default; change here if the user decides otherwise).
+- **Age:** 29 (Kate, 2 Dec 2026). **Lives:** a small rented flat in London (default; change here if the user decides otherwise).
 - **Personality:** quiet, observant, curious, a little nostalgic. She notices what others walk past.
   Calm, never loud. She doesn't show off; she *lets you in on something*.
 - **Tagline idea:** *"Quiet routines & hidden stories."*

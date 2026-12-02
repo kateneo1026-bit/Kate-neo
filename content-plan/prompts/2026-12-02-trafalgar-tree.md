@@ -161,7 +161,7 @@ Same prompt as clip 02, but replace the trees sentence with:
 and add to Avoid: `trees standing upright, trees growing out of the deck, holes in the deck, engine, smoke, exhaust`.
 
 ## 🎙️ Voiceover v2 · 4 clips × 4s = 16s (Kate, 2 Dec)
-Voice "Kate · Hidden London" · **Speed 1.0** (0.90 is too slow for 4s) · Stability 55% · Similarity 75% · Style 15%.
+Voice "Kate" · **Speed 1.0** (0.90 is too slow for 4s) · Stability 55% · Similarity 75% · Style 15%.
 Each line is ~10 words ≈ 4s. Generate them **one by one** (one file per clip) so each fits its clip exactly in CapCut.
 
 | Clip | Line (paste into ElevenLabs) |
@@ -180,7 +180,7 @@ Lights on Thursday. <break time="0.3s" /> Send this to someone who called it dis
 ```
 If a line runs over 4.5s: remove its `<break>`, or set Speed 1.05 for that line only.
 
-## 🎙️ Voiceover v1 (20s, replaced by v2) · ElevenLabs (voice "Kate · Hidden London", settings in `references/voice-kate.md`)
+## 🎙️ Voiceover v1 (20s, replaced by v2) · ElevenLabs (voice "Kate", settings in `references/voice-kate.md`)
 ~60 words ≈ 22s at speed 0.95 (trim pauses if it runs long).
 ```
 Everyone says London's Christmas tree is disappointing. <break time="0.6s" /> But it was once... smuggled. <break time="0.8s" />
