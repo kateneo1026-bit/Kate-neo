@@ -10,7 +10,7 @@
 
 ### Recognisable "Kate signatures" (keep identical in every Flow prompt)
 - **Skin:** fair with warm undertones, natural texture. **Write it in every prompt where her hands, legs or back show.** If you change it, change it in `cinematic-generation-standard.md` too.
-- Hands: slim, **almond nails painted mocha brown**, a **thin gold ring on the right index finger**, a small gold watch with a brown leather strap.
+- Hands (**locked 2 Dec 2026**, image `references/kate/kate-hands-master.png`): slim with long slender fingers, **medium almond nails in soft mocha-taupe brown**, **two thin plain gold rings (index + ring finger)**, a **delicate thin gold chain bracelet**, **caramel-camel chunky rib-knit sleeve**. No watch.
 - Hair (back view only): **long chestnut-brown hair in a low claw-clip bun**.
 - Clothes: **oversized camel knit jumper**, cream linen shirt, chocolate wool coat, ribbed brown socks.
 - Objects: a **speckled cream stoneware mug with a brown rim**, a **worn brown leather book/notebook**, a brass lamp with a pleated cream shade, dried hydrangeas, a chocolate chunky knit throw, a clear dome umbrella, a tan quilted shoulder bag.

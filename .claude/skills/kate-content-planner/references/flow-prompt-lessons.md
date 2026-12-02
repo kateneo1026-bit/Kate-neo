@@ -60,7 +60,7 @@
 | Name | What it is (from the references) |
 |---|---|
 | `kate-window` (signature) | Wide wooden windowsill, brass lamp with a pleated cream shade (on), dried hydrangeas in a cream vase, chocolate chunky knit throw, speckled cream stoneware mug with a brown rim, worn brown leather book, rain on the glass, London terraced houses with chimney pots outside |
-| `kate-hands` | **Fair skin with warm undertones**, slim hands, five correctly formed fingers, mocha almond nails, thin gold ring on the right index finger, small gold watch with a brown leather strap, oatmeal/camel knit cuff. **Make this image first, check the hands carefully, and reuse it.** |
+| `kate-hands` | **Locked 2 Dec 2026:** `references/kate/kate-hands-master.png` (Kate's Flow frame). Fair skin with warm undertones, long slender fingers, medium almond nails in soft mocha-taupe brown, two thin plain gold rings (index + ring finger), a delicate thin gold chain bracelet, caramel-camel chunky rib-knit sleeve. Always use it as an ingredient. |
 | `kate-back` | Back view, fair skin, long chestnut hair in a low tortoiseshell claw clip, chocolate wool coat **or** brown blazer + skirt with dark tights, tan quilted shoulder bag, clear dome umbrella |
 | `kate-flat` | Walnut wood, linen curtains, cream bouclé chair, warm lamps at three heights, books, dried flowers |
 
