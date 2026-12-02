@@ -2,6 +2,7 @@
 
 This notebook records what I've learnt making Kate's reels with Google Flow (Veo).
 **Read it before writing any Flow prompt, and add a Log entry after every reel.**
+**Also read `references/realism-check.md` (23 Nov): why our clips look AI, and the realism block to paste into every prompt.**
 
 ---
 
@@ -9,27 +10,39 @@ This notebook records what I've learnt making Kate's reels with Google Flow (Veo
 
 ### Always include
 1. **"Vertical 9:16"** at the start of the prompt, and set 9:16 in Flow's settings.
-2. **The look:** `ultra-sharp, clean modern digital cinema look, photorealistic, high detail`.
-3. **The camera:** lens + aperture + one slow movement (`slow smooth push-in`, `slow gimbal walk forward`, `static on a tripod`).
+2. **The look (updated 23 Nov):** the realism block from `references/realism-check.md`: `realistic lifestyle video, looks filmed on a good phone camera, photorealistic, sharp focus on the subject, true-to-life colours, gentle warm white balance, soft natural contrast, well exposed with open shadows and visible detail, matte natural textures`. The old `ultra-sharp … digital cinema look` + `cinematic` gave dark, orange-and-teal, glossy clips.
+3. **The camera:** lens + aperture + almost no movement. Default `locked-off camera` or `barely perceptible slow push-in`, 35–50mm at f/4 so the background stays recognisable. Let the subject move, not the camera.
 4. **One action per clip, at natural speed** (keep only the *camera* slow), and **movement from the very first frame** (steam already rising, door already open, phone already ringing). Viewers decide in under 2 seconds.
    For events, give the **order and timing**: `already ringing at 0s; within the first 2 seconds the hand lifts the receiver; the ringing stops`.
 5. **The same "set" description, word for word, in every clip of a reel** (objects, colours, light, sleeve/hands), so the clips look like one place.
 6. **A colour palette line** (e.g. `honey gold, crimson, warm amber against muted navy dusk`).
 7. **Real places: describe the real details** from reference photos (look at them **before** the first prompt, never describe from memory) (wall colour, objects, lamps, signs). A generic prompt gives a generic place.
-8. **People:** `framed from the shoulders down` or `seen only from behind`. Faces are where AI fails most, and they break the "hidden" mood.
+   **Every clip of a real place:** write a **Real-photo check** table first (real detail → what the prompt says), put the details in the prompt **and** the wrong look in the Avoid line. No real photos seen yet → ask Kate for 2–3 photos first.
+   **Real colours beat the default palette:** if the real place is dark, keep it dark and make it bright with **light** (windows, lamps, fire, sun), never by changing the materials.
+8. **Kate's account is faceless: no people as the subject.** No woman or "Kate" figure in a scene, **not even seen from behind** (21 Nov: the woman on the bench with a cup was rejected; 25 Nov: the same mistake, caught by Kate). Let places and objects tell the story: an empty bench, an open door, steam from a cup left on a bench. Historical figures **seen only from behind** are OK only in a "past" scene the story needs (19 Nov, the couple on the stairs), with the camera behind them (`heads stay turned away… no face and no profile`). Add `people, a person sitting, faces, silhouettes, hands` to the Avoid line. Small falling objects: `lands flat on its side`.
+   **Update 3 Dec (Kate): hands are back for cosy reels.** Only **one hand of Kate** (the identity block in `.claude/skills/kate-content-planner/references/cinematic-generation-standard.md`), one slow action with the grip described, 50mm, the `kate-hands` image as an ingredient. Still **no face, no body, no back view**. **Kate's hand is locked (2 Dec):** `references/kate/kate-hands-master.png` as an ingredient + the identity block in `content-plan/strategy-5k.md` §5, in every clip. Hidden stories stay object-led. **Cocoa**, Kate's chocolate-brown Burmese cat, may appear in cosy reels (master image in `content-plan/strategy-5k.md` §5, always as an ingredient).
 9. **Audio line:** describe 2–3 natural sounds, then end with `No music, no speech.`
-10. **Avoid line:** `film grain, dust, specks, flickering, text, numbers, timestamps, watermarks, logos, faces, extra fingers, distorted hands, fast camera movement`.
+10. **Avoid line:** `film grain, dust, specks, flickering, text, numbers, timestamps, watermarks, logos, faces, extra fingers, distorted hands, fast camera movement, dark underexposed image, crushed blacks, orange-and-teal colour grade, oversaturated colours, cyan or bright blue sky, blown-out lamp, glossy wet-looking surfaces, heavy bokeh, HDR look`.
 11. **The same object in every clip: text alone is not enough.** Pause on the best clip, save that frame as an image (Flow's image ➕ button) and use it as an **ingredient or start frame** for every other clip, with the words `exactly the same pillar as in the reference image`.
 12. **Name the exact period object** (e.g. `1920s black candlestick telephone: tall upright stem, mouthpiece on top, separate earpiece hanging on a hook at the side`). Otherwise the AI picks a generic one.
 13. **Vary the light, and make the hook bright.** Not every reel at night: dark openings lose viewers. Golden hour (low warm winter sun) is bright *and* cosy.
 14. **Pick Flow-friendly topics.** The story must work without an exact copy of a strange real object (police box, specific statue, odd building). At most one clip has to look like the real place. Stories carried by people from behind, animals, candlelight or objects work best. (20 Nov police box: 4 rounds, never usable.)
 15. **Two-round rule.** A clip that fails twice → use the spare or drop it. The key visual fails twice → change the topic that day.
 16. **Famous buildings: one angle, bottom to top.** Pick the single view in a real photo (e.g. the west front, straight on), describe it from the doors up, and list what is *not* there in the Avoid line (`spire in front of the towers, dome`). Never mix parts seen from different sides. No small animals in landmark shots.
+17. **Bright first (23 Nov).** Daylight is the default light, with a `pale overcast grey-white sky` (or golden hour). Evenings and pubs: `well lit by two or three warm lamps and the fire, shadows keep detail`. Lamps `glow softly, not blown out`. Never `dark`, `dim`, `moody`, `deep shadows`, `2700K`.
+18. **A full still life, not an empty room.** Hero object + 3–5 everyday props at different heights + one natural detail (dried flowers, leaves, berries) + one fabric (creased linen, chunky knit). Matte, dry textures.
+19. **One real-speed movement** is the hook: pouring coffee, steam, a candle flame, rain trickling, leaves moving, a bird turning its head.
+20. **Frame 1 must prove the hook (26 Nov).** If the hook says "trees *inside* a church", frame 1 must show *inside*: looking up from the nave, open sky where the roof was, branches crossing the empty window arches. A tree in front of a ruin looks like any churchyard (St Dunstan: skip rate 68%, half gone by 2s). Ask: *"With the sound off and no text, does frame 1 already look impossible?"*
+21. **Hook text never on sky or a window (26 Nov).** Bright sky is as bad as bright lamps. Put the words on a calm, darker area (stone wall, ground, dark wood) **or** use Instagram/CapCut text with a soft dark background band. Check frame 1 on the phone at arm's length before posting.
+20. **A place cue** in the background (slate roofs and chimney pots, a lake, a lane, a church tower), softly out of focus but recognisable.
+21. **Fine rain:** `fine small raindrops and a few thin trickles on the glass, the view outside in focus, no reflections in the glass`.
 
 ### Never
 - **"35mm film" or "grain"** in the prompt. It adds dust, black specks and fake date stamps (e.g. "9/13").
 - **Lettering or signs you didn't spell out.** AI writes nonsense ("AULMS", "R:RZLPER"). Either ask for `no lettering` and add the text in CapCut, or spell out the word: `the single word "Rules"… Exact spelling: R-u-l-e-s` + `Avoid: misspelled words, extra letters, any other text`. Re-run once, then fall back to CapCut.
-- **"Blue hour" on its own.** It gives a bright cyan sky. Write `muted deep navy-blue sky, just after sunset`.
+- **"Blue hour", "dusk", "navy sky".** They give a bright cyan sky. Use a pale overcast grey-white sky or golden hour instead.
+- **"Cinematic", "moody", "dramatic", "dark", "2700K", "polished/varnished wood".** They give the dark, orange, glossy AI look (23 Nov comparison).
+- **Odd props** ("wrapped in paper with string", parcels). Use ordinary objects people own.
 - **Vague wall art** ("framed cartoons", "pictures"). It gives childish cartoons. Write `black-and-white vintage sketches and gilt-framed oil portraits`.
 - **Brand names or logos on products.** Write `no logos or brand names`.
 - **Screenshots or clips from other creators** as Flow ingredients or in the reel. That's copyright, even with the watermark removed.
@@ -162,6 +175,64 @@ Avoid: text, subtitles, logos, visible faces, modern clothing, fast movement.
 - **Correction (v2):** one simple, straight-on view (the west front from the square), described from Kate's real photo, top to bottom: three portals → row of king statues → rose window → open arched gallery → two identical flat-topped square towers, no spires. Avoid line: `spire in front of the towers, dome, cupola, pointed tower tops`. No bee in that clip. Spare: a closer tilt from the kings to the rose window.
 - **Lesson (new rule 16):** for a famous building, choose **one camera angle** that matches a real photo, describe it **from bottom to top**, and say what is **not** there (no spire, no dome). Don't mix parts that are only visible from different sides. Keep small animals out of landmark shots (they come out giant).
 
+### 2026-11-25 · Bees reel results + realism rules merged
+- **Result (25 Nov, ~15h):** 476 views, **11s average watch** (best ever, 24s reel), skip rate 43% ("lower" than typical). Broke the ~120 wall: Reels tab 74%, **Explore 26%** (first time). 0 sends, 0 saves, 0 follows.
+- **What worked:** golden-light bees moving at 0s, a famous place in the hook, a fire shown only as glow and smoke.
+- **Housekeeping:** the 23 Nov realism rules (`references/realism-check.md`, rules 2, 3, 7, 8, 10, 17–21) were on an unmerged branch. Now merged here. Use them from today.
+
+### 2026-11-25 · Reel "A London church with trees inside" (hidden story, St Dunstan-in-the-East)
+**Clip 4: today, a quiet bench**
+- What went wrong: I wrote "a woman in a camel coat, seen from behind, on the bench". The account is faceless (rule 8): the 21 Nov rule was on an unmerged branch and missing here.
+- Correction: an empty bench with a steaming paper cup and a folded scarf left on it, the fountain trickling. `people, silhouettes, hands` in Avoid. Rule 8 restored.
+
+**Clip 2: 1941 glow and smoke**
+- First prompt: v1 in `content-plan/daily/2026-11-25-improved.md` ("orange glow from beyond the walls… no visible flames on the building").
+- What went wrong (Kate's screenshot): the tracery, embers and glow on the stone were good, but Flow put a bright, blown-out flame on the stone sill at the bottom left. It looks like a campfire on stone, not a city on fire.
+- Correction: quick fix = zoom in CapCut on the upper window (tracery + embers + smoke). Re-run (v2) = `the fire itself is out of frame, below and behind the wall; only its orange light on the stone` + Avoid `visible flames, fire on the ground, bonfire, campfire`.
+- Result v2 ✅ (12:19): fire out of frame, glow on the stone, smoke and embers through the window, a gable with a cross against a dark sky. Only a tiny flame on the right sill and one at the bottom edge: zoom ~115% and move the frame up in CapCut. Used.
+- Lesson: "no visible flames on the building" is not enough: Flow still draws a fire somewhere. Say where the fire is (out of frame) and ban flames in the Avoid line.
+
+**Results (26 Nov, ~18h)**
+- 46 views, 13s average watch (**best ever**), save 1, comment 1, 0 sends, 0 follows. **Skip rate 68.2%** (bees 43%, parrot 42%): ~50% gone by 2s, ~70% by 4s, then ~20% stayed flat to the end.
+- What went wrong: the story held whoever got past second 2, but the first frame didn't: the hook text sat on the bright window and sky, and the frame looked like a tree in front of a ruin, not a tree *inside* a church. Also the test group had moved after the bees reel (see `reviews/diagnosis-2026-11-26.md`).
+- Lesson: new rules 20 (frame 1 proves the hook) and 21 (no hook text on sky).
+
+### 2026-11-27 · Reel "London's real Diagon Alley hides a Roman ruin in a barber's basement" (prep, Leadenhall Market)
+- **First prompt (clip 1):** written from text sources only: "arched roof… ironwork painted maroon and cream with dark green details", no dome, no lanterns.
+- **What went wrong (before any credits were spent):** Kate's 2 real photos showed it was wrong: the lanes are **barrel vaults** with thin cream ribs, the ironwork isn't green (the green is on shopfronts), and the best view is from **under the octagonal glass dome** (maroon ribs, blue-grey panels, 3 amber lanterns) with **deep-red fluted columns**.
+- **Correction:** clip 1 and its spare rewritten from the photos (`content-plan/prompts/2026-11-28-leadenhall.md`); wrong looks added to the Avoid line (pointed Gothic arches, green ironwork, lettering on the frieze).
+- **Lesson:** text descriptions of a place are not enough (rule 7 confirmed). Ask Kate for 2 photos **before** writing the prompt, and use other creators' photos only to describe the place in words, never as an ingredient.
+
+### 2026-11-30 · Reel "Oxford is older than…" (hidden story, Radcliffe Camera, Oxford)
+- **Prompts:** `content-plan/daily/2026-11-30-improved.md` (v1). New: a **Gemini cover** of the building used as the **start frame** of clip 01, so the cover and frame 1 match and the place is recognisable in 1s (Kate's rule for this reel).
+- **v1 written without real photos** (reference sites blocked from this session). Kate to send 2–3 real photos; compare clip 01 side by side and put every difference in the Avoid line (St Pancras lesson).
+- **Result v1 (Kate, 14:33):** clip 01 was a believable round domed building but **not the Radcliffe Camera**: statues on the balustrades, flat pilasters, a tall dome with dormers, a cathedral spire and a huge Gothic tower right behind it. The skyline spare put the dome on a **Gothic** building and added a **crane**. Clip 04 (bicycles) was good: kept.
+- **Cause:** a unique famous building again (rule 14), camera too close and low, and "towers behind" made Flow put big cathedral towers next to it.
+- **Correction (v2):** a real free stock clip first (Pexels/Pixabay, licence checked); otherwise a **high, distant aerial** like the real photos, the real parts (rusticated base, paired round columns, urns, small round windows in the dome) and every v1 mistake in Avoid (`statues on the balustrade, dormer windows, cathedral spire close behind, cranes`). Kate wanted the inside too: clip 02 became the library interior from her photos.
+- **Lesson:** for a famous building, use **real footage** when it exists; Flow is for the past and for interiors. Write `cranes` in the Avoid line of every skyline.
+- **v2 result (15:26):** the **Gemini image** of the Radcliffe Camera was right (paired columns, urns, round dome windows, lawn and railings, All Souls towers further back) ✅. A Flow clip made **without** that start frame went wrong again (porthole windows at the base, cathedral towers). Library interior ✅ but with **2 green exit signs**: add `exit signs, emergency signs` to the Avoid line of every interior. Scholars ✅, bicycles ✅.
+- **Lesson:** for a landmark, **get it right in Gemini first, then animate that image** (Frames to Video). Text-only Flow prompts don't hold the shape.
+
+- **Posted result (1 Dec, ~19h):** 192 views, skip 48.4% ("lower"), 9s average on 20s, like rate 3.9% ("higher"), but only 1 send, 1 save, 0 follows. UK 40%. The Gemini-first landmark clip held viewers; the **topic** limited sends (the Aztec fact is a well-known meme).
+- **Lesson (topic, not Flow):** a famous place gets the view; only a fact that's **new** to the viewer gets the send. Every reel also needs a 📍 how-to-go end card to give a reason to save.
+
+### 2026-12-02 · Reel "London's 'disappointing' tree… was smuggled." (prep, Trafalgar Square)
+- **First prompt (clip 01 v1):** written from my notes: column on the left, fountain on the right, "a star on top" in the Avoid line.
+- **What went wrong (before any credits were spent):** Kate's 3 real photos showed the tree has **a small star on top**, it's **very narrow, almost a column**, and from the classic daytime angle **Nelson's Column is on the right with lions, the fountain on the left**. A crane was also in the real photo.
+- **Correction (v2):** prompt rewritten from the photos, with one angle (rule 16), "full triangular cone-shaped tree" and "a column on the left" in Avoid. Rule 7 confirmed again: my notes had 3 mistakes in one clip.
+
+- **Clips 02–04 (Kate, 15:18–15:21):** 03 (wartime room: taped window, wireless, tea steam) worked first time ✅. 02: trees asked "lying tied down on the deck" came out **standing upright through holes in the deck** + a smoking engine; usable with a crop. 04: "simple bulbs on thin wires hanging straight down" gave **big Edison bulbs on horizontal garlands** (festoon lights).
+- **Lessons:** Flow stands long objects upright: say `lie flat on their sides, trunks pointing to the bow` and Avoid `standing upright, growing out of the deck`. For lights, give the **size** (`tiny, the size of a fingertip`), the **direction** (`vertical lines, like a curtain`) and Avoid `festoon lights, Edison bulbs, horizontal garlands` (rule: describe what *is* there, plus proportions).
+
+- **Clip 04 v2 (16:00):** lights fixed ✅ (size + "vertical lines, like a curtain" worked). But the background became a generic Gothic steeple and a saint on a column: "a church steeple with a clock" and "a column with a statue" are too vague. **v3 (night, Kate's choice):** name the real building and its parts (`St Martin-in-the-Fields: columned portico, square white tower, round clock, tall dark pointed spire`), the horse-and-rider statue, and Avoid `Gothic church, saint statue on a column`. Night is allowed when the real scene is famous at night; write `deep night-blue sky, not cyan` + floodlights so buildings keep detail, and Avoid the photo's edited sparkles and streaks.
+
+### 2026-12-02 · Reel "Your oven made this garland." (lifestyle, Christmas prep)
+**Clip 2: Kate's hand lays an orange slice on the tray** ✅ worked first time
+- **Prompt:** `content-plan/daily/2026-12-02-improved.md`, clip 2 (realism block, one hand, one slow action with the grip, 50mm, oven glowing behind).
+- **Result:** bright, real-looking kitchen; natural hand with 5 fingers, almond mocha-taupe nails, thin gold rings, a gold chain bracelet and a chunky caramel knit sleeve; fresh slices look juicy and real.
+- **Small drift:** one ring in the first frame, two rings at 0:04. The 0:04 frame is now the master.
+- **Lesson:** Kate chose this hand for all content. The frame at 0:04 is saved as `kate-hands` (`references/kate/kate-hands-master.png`) and the identity block was rewritten to match it (two rings, chain bracelet, camel rib-knit sleeve, no watch). Always add it as an ingredient (rule 11) and paste the block word for word.
+
 ### New entry template
 ```
 ### YYYY-MM-DD · Reel "[hook]" ([lifestyle / hidden story])
@@ -172,3 +243,12 @@ Avoid: text, subtitles, logos, visible faces, modern clothing, fast movement.
 - Final prompt ✅: ...
 - Lesson: ... (if it's a new rule, add it to "Rules that work")
 ```
+
+### 2026-11-29 · Reel "St Pancras was built for beer" (hidden story, St Pancras)
+- **First prompts:** v1 in `content-plan/daily/2026-11-29-improved.md`, written from Kate's screenshots but with short descriptions.
+- **What went wrong (Kate's clips vs real screenshots):** good quality, wrong details. Walkway: horizontal stripes and a white plaster ceiling instead of alternating brick/stone blocks and a dark brick vault. Clock: Roman numerals on a brick gable instead of a diamond-marker clock hanging on a blue iron glass screen. King's Cross: one thin vase-shaped column.
+- **Correction (v2):** each detail described exactly where it sits (`hanging on this glass screen`, `the vaulted ceiling also dark red-brown brick, not white`), how the pattern is built (`a block of red bricks, then one stone block`), and the wrong v1 looks added to the Avoid line (`horizontal stripes, white ceiling, Roman numerals, clock fixed on a brick wall`).
+- **Lesson:** for real places, say **where** each object is fixed and **what the pattern is made of**, not just its name. After each generated clip, compare it side by side with the real photo and put every difference in the Avoid line.
+- **Clip 1 v2 (St Pancras tower, 29 Nov):** a believable Gothic tower, but not St Pancras: straight-on and symmetrical, big pale stone corners, a square clock frame, a round window in the gable, gold-and-black pinnacles. Causes in my prompt: "cream stone bands and stone corners" (Flow made the stone dominant), "quatrefoil window" (Flow made glass), "pale gold" (Flow made gold), no camera angle given. **v3:** `three-quarter view from the front-left`, `almost entirely red brick, only thin stone trims`, `set directly into the brick`, `carved stone quatrefoil, not a window`, the real stripe colours, and each v2 mistake in the Avoid line.
+- **Lesson:** every colour or material word gets exaggerated, so give **proportions** ("almost entirely", "thin") and the **camera angle**. Words like "window" or "gold" are taken literally.
+- **Clip 4 v2 (St Pancras clock, 29 Nov):** beautiful, but a hanging double-sided clock with **Roman numerals** in the centre, thin teal frames and open sky behind the glass. Real: a flat clock fixed on the glass, left of centre, no numbers (diamond markers), thick steel-blue frames, the red-brick hotel right behind the glass. **"No numerals" in the prompt didn't work:** Flow follows what you describe, so describe what *is* there (`twelve small gold-and-black diamond markers`) and give position + mounting (`fixed flat against the glass, no bracket, left of centre`).
