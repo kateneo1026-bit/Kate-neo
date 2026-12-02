@@ -47,9 +47,24 @@ Each cosy reel = **1 ambient clip (7–10s) or 2 clips (12–16s)**, an on-scree
 ## 4. Hidden stories (Fri · Sat · Sun 18:00)
 Keep the proven formula (Leadenhall, St Pancras): **famous thing known in 1s → a fact people don't know → 📍 how to go (free · Tube/train · when) → "Send this to a [specific person]"**. UK anchor rule (`reviews/diagnosis-2026-11-26.md`), go-there test, no well-known internet trivia (Oxford, 1 Dec review). Series labels continue: **Hidden London · No. X**, **Hidden Europe · No. X**. Each = 4 Flow clips + 1 spare, ~20s, ElevenLabs voice, "Scenes reimagined with AI."
 
-## 5. Faceless rule for cosy reels
-`references/flow-prompt-lessons.md` rule 8 (Kate, 25 Nov) is kept: **no people, no hands, not even from behind**. The flat, the objects and the weather tell the story: steam, rain, a candle flame, a lamp clicking on, butter melting, a curtain moving, the cat.
-**Optional recurring character: Cocoa, a chocolate-brown Burmese cat** (animals work well in Flow: parrot reel = best skip rate). Make one master image in Gemini and use it as an ingredient every time. Kate: say yes/no and the name.
+## 5. Faceless rule, hands and Cocoa (Kate, 3 Dec)
+- **No face, no body, no back view.** Hidden stories stay object-led (rule 8).
+- **Cosy reels may show one hand of Kate** (product moments: pouring, lighting, placing). Identity block, word for word:
+  `one hand of Kate, a 26-year-old British woman with fair skin with warm undertones and natural skin texture, a slim hand with five correctly formed fingers, short almond nails painted mocha brown, a thin gold ring on her right index finger, a small gold watch with a brown leather strap, the cuff of an oversized oatmeal knit jumper covering the wrist`. One hand, one slow action, describe the grip, 50mm. Remove "hands" from the Avoid line and add `two right hands, extra fingers, distorted hands, fused fingers, arms above the elbow, a person's body, face`.
+- **Cocoa, Kate's cat** (chocolate-brown Burmese), in 2–3 cosy reels a week. Text block, word for word:
+  `Cocoa, a young Burmese cat with a short, smooth, solid chocolate-brown coat, golden-yellow eyes, a rounded head and a slim body, no collar, exactly the same cat as in the reference image`. Avoid: `more than one cat, the cat changing colour or size, a collar, cartoon cat, glowing eyes`.
+- **Make the two master images once (Gemini, free), save them in Flow as ingredients:**
+  - `kate-hands`:
+    ```
+    Vertical 9:16 (1080×1920) photorealistic photo, looks taken on a good phone camera, true-to-life colours, gentle warm white balance, soft natural contrast, well exposed with open shadows. Close-up of one hand of Kate, a 26-year-old British woman with fair skin with warm undertones and natural skin texture, a slim hand with five correctly formed fingers, short almond nails painted mocha brown, a thin gold ring on her right index finger, a small gold watch with a brown leather strap, the cuff of an oversized oatmeal knit jumper covering the wrist, her fingers loosely wrapped around a speckled cream stoneware mug with a brown rim, resting on a pale oak windowsill, soft daylight from a window. Cream, oatmeal and caramel tones. No text, letters, numbers, logos, watermarks or faces.
+    ```
+    Check: 5 fingers, one ring, mocha nails, no extra hand. Re-make it until it's right; it's used for weeks.
+  - `cocoa`:
+    ```
+    Vertical 9:16 (1080×1920) photorealistic photo, looks taken on a good phone camera, true-to-life colours, gentle warm white balance, soft natural contrast, well exposed with open shadows. A young Burmese cat with a short, smooth, solid chocolate-brown coat, golden-yellow eyes, a rounded head and a slim body, no collar, sitting on a pale oak windowsill next to a speckled cream mug and a chocolate knit throw, rain on the window behind, slate roofs under a pale overcast grey-white sky. Full body visible, sharp focus on the cat. Cream, caramel and chocolate tones. No text, letters, numbers, logos, watermarks or faces of people.
+    ```
+- **Where they appear (this plan):** hands → Thu 3, Mon 7, Tue 8, Thu 10, Fri 11, Sat 12 · Cocoa → Sun 6 (her first reel: "Cocoa says hi" in the caption), Wed 9, Sun 13.
+- Two-round rule still applies: if a hands or Cocoa clip fails twice, use the objects-only prompt (it stays in each file as the spare).
 
 ## 6. Kate's flat set (paste word for word into every cosy prompt, rule 5)
 ```
