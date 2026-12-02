@@ -35,7 +35,7 @@ The account is small, so compare posts with each other, never with big accounts.
 If Kate says something feels wrong, also check: the share of views from followers, Story viewers vs follower count, profile taps, the bio and name field, the audience (age, gender, country) vs the plan's target, and anything odd in the screenshots (typos in stickers, VPN, posting gaps).
 
 ## Step 3: Improve today's content
-1. Find today's plan in `content-plan/week-YYYY-MM-DD.md` (the file whose Monday is in the current week). Also look for today's Flow prompts in `content-plan/prompts/` if they exist.
+1. Find today's plan: first `content-plan/daily/YYYY-MM-DD-plan.md` (today's daily plan, new format since 2 Dec), else `content-plan/week-YYYY-MM-DD.md`. Also look in `content-plan/prompts/`. Format and goals: `content-plan/strategy-5k.md` (Mon–Thu 1 cosy reel at 18:00; Fri–Sun a cosy reel at 10:00 + a hidden story at 18:00). On Fri–Sun there are **two** reels to review and improve.
 2. Improve it based on the lesson:
    - **Hook:** if the hook formula or style performed badly, rewrite it with a better formula from `hooks/hooks-library.md`. The **on-screen hook text is one phrase of 4–5 words** that opens a curiosity gap (Kate's rule, 28 Nov; see the top of `hooks/hooks-library.md`). The longer sentence goes in the voiceover. Add the formula number.
    - **Topic or format:** move towards what performed best (e.g. more hidden story, a time stamp in the hook, more natural sound), but keep the post type that's planned for today, unless Kate asks for a change.
@@ -70,6 +70,8 @@ If Kate says something feels wrong, also check: the share of views from follower
   - Demain matin : envoyer les captures des statistiques (vues, partages, enregistrements, abonnés, durée moyenne, taux de skip)
 ```
 
-Post times (UK): weekdays at 12:30 or 19:30, weekends at 10:00, unless the data shows a better time.
+Post times (UK, Metricool best times): cosy reels 18:00 Mon–Thu and 10:00 Fri–Sun, hidden stories 18:00 Fri–Sun, unless the data shows a better time.
+
+**Cosy reels (since 2 Dec):** judge them on avg watch as % of length (target ≥ 60%), saves and sends per 1,000 views, and follows per 1,000 views. Compare cosy vs hidden every day in one line.
 
 Before the checklist, remind Kate in one line of any open profile fix (bio, name field, pinned reels) and to turn the VPN off when she posts.
