@@ -5,6 +5,10 @@ Bad content still gets tested on ~100–300 people (this account's worst normal 
 
 First case: 2–3 Dec 2026. Account reach went 1,064 (28 Nov) → 753 → 389 → 33 (1 Dec) → ~0. Trafalgar tree reel: 20 views. Oven-garland reel: 6 views, 4 viewers, 67% followers.
 
+## Step 0 · Is it real? (check the app, not only Metricool)
+Metricool can lag by a day or more: on 3 Dec it showed 20 views for the Trafalgar reel while the app showed **137**. Before raising an alarm, open the reel in the app (or tap its audio page, which shows the view count) and wait **48 h** from posting.
+Also tap the reel's audio name: **"Original audio"** = no music claim (fine). A song name with a notice, or "audio unavailable" = music problem.
+
 ## Step 1 · Account Status (2 minutes, in the app)
 Profile → ☰ → **Settings and activity → Account Status** (on some versions: Professional dashboard → Account status).
 - Check **"Can your content be recommended to people who don't follow you?"** (or "Recommendations").
