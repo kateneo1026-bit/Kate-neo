@@ -17,6 +17,7 @@ Before writing anything, read the reference files you need:
 | `references/brand-kate.md` | Always. Persona, brown palette, voice, content pillars, recurring series. |
 | `references/audience-psychology.md` | Always for a weekly plan. Needs, pains, psychology, viewer → follower → tribe → buyer ladder. |
 | `references/cinematic-generation-standard.md` | **Every time you write a Flow prompt.** The user's master standard (v3): 7 parts, Kate identity block, hand rules, consistency, historical accuracy, prompt structure. |
+| `references/lifestyle-bible.md` | Whenever Kate's lifestyle appears (reels, Stories). Look v2, the 4 lifestyle formats, scene prompts. |
 | `references/flow-prompt-lessons.md` | **Every time you write a Flow prompt.** Top rules, Kate's sets, daily-routine scene library, negative list, lessons log. |
 | `references/production-flow-elevenlabs.md` | Any time you write Flow prompts or voiceovers. Credit budget and consistency rules. |
 | `references/distribution-health.md` | **First**, whenever 2 reels in a row get < 50 views after 24 h or < 20% non-followers. Fix distribution before planning content. |
