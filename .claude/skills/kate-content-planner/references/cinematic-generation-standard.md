@@ -43,7 +43,7 @@ Flow cannot guess who Kate is. If the prompt doesn't describe her, Flow chooses 
 
 > **Hands / arms:** `Kate, a 26-year-old British woman with fair skin with warm undertones and natural skin texture, slim hands with five correctly formed fingers, short almond nails in glossy dark chocolate brown, a thin gold ring on her right index finger, a small gold watch with a brown leather strap on her left wrist, the cuff of an oversized oatmeal knit jumper`
 >
-> **Back view:** `Kate, a slim 26-year-old British woman with fair skin, seen only from behind, long chestnut-brown hair in a low tortoiseshell claw clip, [outfit from brand-kate.md], no face visible`
+> **Back view: RETIRED by the user on 3 Dec 2026. Use POV (hands, legs, lower body) instead.** Old text, for reference only: `Kate, a slim 26-year-old British woman with fair skin, seen only from behind, long chestnut-brown hair in a low tortoiseshell claw clip, [outfit from brand-kate.md], no face visible`
 >
 > **Legs/POV:** `Kate's legs in dark straight-leg jeans / dark tights and brown leather ankle boots, seen from her own point of view`
 

@@ -27,7 +27,9 @@
 - **Knits:** oversized oatmeal chunky-knit jumper (sleeves over the hands) · cream cable-knit lounge set · camel jumper.
 - **Outdoor:** long chocolate wool coat (same as the back views) · cream wide-leg wool trousers · taupe suede ankle boots · brown jeans + white canvas trainers (casual days) · brown leather crossbody bag.
 - **Objects:** speckled cream stoneware mug · plain amber jar candles · slim black long-neck lighter · old hardback books (pages unreadable) · leather journal · dried hydrangeas · sherpa throw · bouclé chair.
-- **Shot types (in priority order):** POV looking down (hands, mug, legs, feet) · window composition · back view walking · top-down still life.
+- **Shot types (user rule, 3 Dec 2026):** Kate is shown **only through her own eyes**: hands, legs, lower body, feet (POV). **No back views** (no hair, head or full figure from behind). Then window compositions and top-down still life.
+- **Rain rules:** raindrops only on the **outside** of the glass; everything inside the room is dry (say it in the prompt). Outdoors in rain, Kate holds a **clear dome umbrella** (rim visible at the top of the POV frame) and stays dry.
+- **Actions finish naturally:** if she lifts a drink, she drinks (the mug goes up to her lips, out of frame). Don't pick up and put down in the same shot.
 
 ## 3. The four lifestyle formats (each carries a hidden story)
 | Format | Structure (20–25 s) | Example |
