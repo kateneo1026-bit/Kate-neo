@@ -63,6 +63,12 @@ Until then: make reels with **text on screen + music only**, or use the voice on
 - Credits: free ≈ 10,000 characters/month (≈ 10 minutes). One week of VO ≈ 4 × 350 chars = ~1,400 chars.
 
 ## Edit in Instagram or Edits (free): avoid CapCut's watermark
+
+**Kate's workflow (user's tools, confirmed 3 Dec 2026), with the safe settings:**
+1. **CapCut** = cutting the Flow clips + on-screen text only. **No CapCut music** (CapCut's library is built for TikTok and is high-risk on Instagram), no CapCut templates or stickers. In CapCut settings, turn **"Add default ending"** OFF and check the last frames for any logo before exporting. Export 1080×1920, no watermark.
+2. Check every Flow clip's corners for a visible Veo/Flow mark. If there is one, crop it (scale ~105%) in CapCut.
+3. **Instagram / Edits** = voiceover (ElevenLabs file), **music from Instagram's library**, subtitles, cover, post. On a **Business** account the library is limited to Meta's royalty-free sounds; a **Creator** account has more music. Either is fine; never import music from outside.
+4. Length: 20–25 s (the user's max is 25 s, which is ideal).
 Reels with another app's watermark (CapCut end screen, Veo/Flow logo) aren't recommended to non-followers. Edit in Instagram or Meta's **Edits** app; if CapCut is used, remove the ending clip and export with no watermark. Add music from Instagram's library inside Instagram.
 
 1. Upload the clips in order and trim each to 2–4 seconds.
