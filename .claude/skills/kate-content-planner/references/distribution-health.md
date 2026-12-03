@@ -11,6 +11,8 @@ Profile → ☰ → **Settings and activity → Account Status** (on some versio
 - 🟢 Green = eligible → go to Step 2.
 - 🔴 Red / "not eligible" → open it, read the reason, take a screenshot. Remove the post it names, or **appeal** if it's wrong. Then post only 100% original content for 30 days. Eligibility comes back when most recent posts are original.
 
+**Note: "Monetisation → Established presence" (orange)** is not a reach problem. It means Instagram's *own* money tools (bonuses, gifts, subscriptions) aren't available yet, usually because the account is new or small. It doesn't affect recommendations, and it doesn't block external affiliate links (link-in-bio, DMs). Seen on @kate.uncovers on 3 Dec 2026 with Recommendation eligibility 🟢.
+
 ## Step 2 · Each recent reel
 Open the reel → **View insights**. Look for a note like "This reel isn't eligible for recommendation", and check:
 | Check | Why | Fix |
