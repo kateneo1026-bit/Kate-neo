@@ -129,4 +129,6 @@ If people appear in the background, write `blurred people with umbrellas walking
 | 2026-11-24 | Weekly review | 4-clip story reel (Stir-up) kept people in the first 3 s (52% skip) but lost them after. Aim for ~20 s and reveal the answer by second 8 | Testing |
 | 2026-12-01 | Weekly review | Carousel reached 7 people (~15 followers): carousels barely reach non-followers on a small account. Post the carousel the day after the strongest reel, with music, strongest hook on slide 1 | Testing |
 | 2026-12-01 | Weekly review | Reels with a famous hook + hidden history + practical visit line + "send this to a [person]" got 843–1,085 reach and real saves/shares; a moving story with no visit info (Notre-Dame bees) got hold but 0 saves | Testing (strong) |
+| 2026-12-03 | Reach collapse (Trafalgar 20 views, garland 6 views) | Two reels in a row with almost no non-followers = a distribution/eligibility problem, not a creative one. Run `distribution-health.md` first | Top rule (process) |
+| 2026-12-03 | Garland reel | A generic DIY lifestyle reel with a weak hook ("Your oven made this garland") and no place or hidden story breaks the account's series. Lifestyle must carry a hidden story or a real place | Testing |
 

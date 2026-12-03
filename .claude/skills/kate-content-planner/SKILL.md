@@ -19,6 +19,7 @@ Before writing anything, read the reference files you need:
 | `references/cinematic-generation-standard.md` | **Every time you write a Flow prompt.** The user's master standard (v3): 7 parts, Kate identity block, hand rules, consistency, historical accuracy, prompt structure. |
 | `references/flow-prompt-lessons.md` | **Every time you write a Flow prompt.** Top rules, Kate's sets, daily-routine scene library, negative list, lessons log. |
 | `references/production-flow-elevenlabs.md` | Any time you write Flow prompts or voiceovers. Credit budget and consistency rules. |
+| `references/distribution-health.md` | **First**, whenever 2 reels in a row get < 50 views after 24 h or < 20% non-followers. Fix distribution before planning content. |
 | `references/daily-review.md` | User asks for a daily review, sends today's clips/numbers or inspiration screenshots. |
 | `references/weekly-review.md` | **Before every weekly plan**, and when the user asks for a weekly review. |
 | `references/affiliate-and-compliance.md` | Any post with a link. Programmes, UK/EU ad disclosure, AI labelling. |
@@ -76,6 +77,9 @@ Before writing anything, read the reference files you need:
 
 ## Non-negotiable rules
 
+- **Distribution first.** If reach has collapsed, run `distribution-health.md` before anything else.
+- **Reels:** 15–35 s (never over 90 s), edited in Instagram / Edits, music from Instagram's library, no other app's watermark (CapCut end screen, Veo logo), 100% own Flow material.
+- **Posting times (Metricool best times, Dec 2026):** reels Wed–Fri **10:00–11:00**, second choice **18:00**; weekends 10:00. Update from Metricool monthly.
 - **Faceless always.** Hands, back view, over-the-shoulder, silhouettes, reflections with no
   face, feet, objects. Never generate Kate's face.
 - **Cinematic Generation Standard v3 for every prompt.** Priorities: photographic realism ·

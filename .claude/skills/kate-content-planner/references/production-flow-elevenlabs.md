@@ -62,7 +62,9 @@ Until then: make reels with **text on screen + music only**, or use the voice on
 - Length: **~2.3 words per second**, so a 25-second reel needs ~55–60 words.
 - Credits: free ≈ 10,000 characters/month (≈ 10 minutes). One week of VO ≈ 4 × 350 chars = ~1,400 chars.
 
-## Edit in Instagram (free)
+## Edit in Instagram or Edits (free): avoid CapCut's watermark
+Reels with another app's watermark (CapCut end screen, Veo/Flow logo) aren't recommended to non-followers. Edit in Instagram or Meta's **Edits** app; if CapCut is used, remove the ending clip and export with no watermark. Add music from Instagram's library inside Instagram.
+
 1. Upload the clips in order and trim each to 2–4 seconds.
 2. Add the ElevenLabs audio, plus quiet music at 10–15% volume.
 3. Add serif text in cream: hook in the first frame, then small captions (or auto-captions).

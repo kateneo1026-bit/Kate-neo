@@ -104,6 +104,7 @@ Every prompt covers: 01 Lighting: physically motivated, natural falloff, realist
 Kate identity (always when hands, legs or back show): a 26-year-old British woman with fair skin with warm undertones, slim hands with five correctly formed fingers, short almond mocha-brown nails, a thin gold ring on the right index finger, a small gold watch with a brown leather strap, an oversized oatmeal knit cuff; from behind: long chestnut-brown hair in a low tortoiseshell claw clip. Never show her face.
 Hands: one hand, one slow action, describe the grip, 50mm medium close-up, no labels or text on objects.
 Consistency: same identity, outfit, props, time of day and light direction in every clip of a reel.
+Editing: edit in Instagram or Edits; if CapCut is used, remove the ending clip and any watermark; crop any visible Veo/Flow logo; music only from Instagram's library; reels 15-35 s. Reels with other apps' watermarks are not recommended to non-followers.
 ```
 
 ### Story rule for `kate-uncovers-weekly-plan` (matches kate-content-planner)
