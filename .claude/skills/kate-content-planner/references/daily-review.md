@@ -24,7 +24,7 @@ Score 0–5 for each:
 | Kate identity | Fair skin with warm undertones, mocha nails, gold ring, oatmeal cuff / chestnut claw-clip hair | **wrong skin tone**, missing nails/ring, different outfit from the other clips |
 | Hands & body | Five natural fingers, believable grip and weight, natural movement | 6 fingers, merged/blurred fingers, twisted wrist, morphing |
 | Lighting & camera | Motivated light, controlled highlights, one smooth camera move | glow, flicker, sudden exposure change, jerky move |
-| Toffee (if in the clip) | Same ginger tabby, cream chest/paws, amber eyes, calm natural movement | extra or missing legs, two tails, colour or stripes changing, morphing paws, near a flame |
+| Toffee (if in the clip) | Same ginger tabby, white chest and paws, white-tipped striped tail, amber eyes, calm natural movement | extra or missing legs, two tails, colour or stripes changing, morphing paws, near a flame |
 | Text & logos | None (plain labels) | letters, labels or brand logos appear |
 | Motion & mood | One calm movement (rain, steam, flame) | jerky camera, things jump |
 

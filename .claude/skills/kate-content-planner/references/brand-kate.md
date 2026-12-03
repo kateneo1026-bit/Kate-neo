@@ -5,7 +5,7 @@
 - **Personality:** quiet, observant, curious, a little nostalgic. She notices what others walk past.
   Calm, never loud. She doesn't show off; she *lets you in on something*.
 - **Tagline idea:** *"Quiet routines & hidden stories."*
-- **Her cat: Toffee**, a calm ginger tabby (cream chest and paws, amber eyes). A recurring character in home scenes; identity block and rules in `lifestyle-bible.md`.
+- **Her cat: Toffee**, a calm ginger tabby (white chest and paws, white-tipped striped tail, amber eyes; reference photo `assets/toffee-reference.jpg`). A recurring character in home scenes; identity block and rules in `lifestyle-bible.md`.
 - **Faceless:** the viewer *is* Kate (POV) or sees her from behind, her hands, her silhouette.
 - **AI character:** her bio says so openly (see compliance file). This builds trust; it doesn't hurt reach.
 

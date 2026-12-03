@@ -50,7 +50,7 @@ Flow cannot guess who Kate is. If the prompt doesn't describe her, Flow chooses 
 (Skin tone default = fair with warm undertones. The user can change it in `brand-kate.md`, and then it must change here too.)
 
 ## Toffee, Kate's cat (when she appears)
-`Toffee, Kate's cat: a calm medium-sized ginger tabby cat with soft darker orange stripes, a cream chest and cream front paws, amber eyes, a slightly fluffy tail, natural cat anatomy with four legs and one tail`. Use the `kate-cat` reference image. Never near a flame. Never in historical scenes.
+`Toffee, Kate's cat: a calm medium-sized ginger tabby cat with soft darker orange stripes, a white chest and white paws, amber eyes, a ringed striped tail with a white tip, natural cat anatomy with four legs and one tail`. Use the `kate-cat` reference image. Never near a flame. Never in historical scenes.
 
 ## Hands: rules (hands are the #1 failure in AI video)
 - **One hand** in frame when possible; two hands only if each has a clear job.
