@@ -1,5 +1,7 @@
 # Cinematic Generation Standard (Kate) · v3, set by the user on 22 Nov 2026
 
+> **4 Dec 2026:** full-length v3 prompts gave too many mistakes on free Veo 3.1 Lite. Keep these priorities and identity blocks, but write prompts with **`flow-image-first.md`** (image first, short prompts, one subject per clip).
+
 > **This is the master standard for every Google Flow video and image prompt.** It overrides older prompt advice.
 > Used by: `kate-content-planner` (this repo). Paste-ready block for the account skills
 > `kate-uncovers-video` and `kate-uncovers-weekly-plan` is at the bottom.

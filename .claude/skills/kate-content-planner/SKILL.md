@@ -16,6 +16,7 @@ Before writing anything, read the reference files you need:
 |---|---|
 | `references/brand-kate.md` | Always. Persona, brown palette, voice, content pillars, recurring series. |
 | `references/audience-psychology.md` | Always for a weekly plan. Needs, pains, psychology, viewer → follower → tribe → buyer ladder. |
+| `references/flow-image-first.md` | **Every time you write Flow prompts (from 4 Dec 2026).** Image first (40–70 words), then animate with Frames to Video (15–35 words). One subject per clip. Replaces long text-to-video prompts. |
 | `references/cinematic-generation-standard.md` | **Every time you write a Flow prompt.** The user's master standard (v3): 7 parts, Kate identity block, hand rules, consistency, historical accuracy, prompt structure. |
 | `references/lifestyle-bible.md` | Whenever Kate's lifestyle appears (reels, Stories). Look v2, the 4 lifestyle formats, scene prompts. |
 | `references/flow-prompt-lessons.md` | **Every time you write a Flow prompt.** Top rules, Kate's sets, daily-routine scene library, negative list, lessons log. |
