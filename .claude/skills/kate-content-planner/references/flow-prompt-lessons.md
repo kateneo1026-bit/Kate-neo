@@ -136,4 +136,6 @@ If people appear in the background, write `blurred people with umbrellas walking
 | 2026-12-03 | Postman's Park clips (user) | Clip A: Kate lifted the mug and put it down without drinking. Write one continuous, finished action ("brings it to her lips, out of frame, takes a sip") | Rule |
 | 2026-12-03 | Postman's Park clips (user) | The user doesn't like back views. Kate is shown only as hands, legs and lower body (POV) | Rule |
 | 2026-12-03 | Postman's Park clips (user) | Clip D: Kate sat in the rain. Outdoors in rain she holds a clear dome umbrella and stays dry. The tablets also showed fake lettering, so keep them far and out of focus | Rule |
+| 2026-12-04 | Daily review | Two reels on the same day (Trafalgar 10:39 + garland 17:59): the second got 6 views. Max **1 reel a day** | Rule |
+| 2026-12-04 | Hodge reel | When a historical animal appears next to Toffee, give it a different colour ("dark grey tabby, not ginger") so viewers don't confuse it with her | Rule |
 
