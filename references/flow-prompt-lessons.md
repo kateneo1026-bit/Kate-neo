@@ -241,6 +241,9 @@ Avoid: text, subtitles, logos, visible faces, modern clothing, fast movement.
 - **Correction:** v3 says `The room is empty and quiet` and never names hands or pushing. Two-round rule applied: the spare (curtain still, condensation trickling) goes first.
 - **Lesson (testing):** for fabric, hair or plants, name the **cause** (breeze), the **part** that moves and **how far** (a few centimetres), and ban billowing/flapping. **Don't name hands, pushing or pulling in a motion prompt**, even as a "no": write `the room is empty` instead.
 
+- **v4 (Kate: "all versions for A and B are false"):** the **story logic** was wrong, not only the motion: clip A showed an open window *with* condensation and clip B a shut, dry window, the opposite of the voiceover. Rebuilt: A = shut window streaming with condensation (drops run), B = same window open, clear glass, steam from a mug drifting out. Curtain removed.
+- **Lesson:** before writing prompts, check each clip against the voiceover and real life: *"Does this picture show what the words say, in the right order, and could it happen?"* Show the problem first, then the fix.
+
 ### New entry template
 ```
 ### YYYY-MM-DD · Reel "[hook]" ([lifestyle / hidden story])
