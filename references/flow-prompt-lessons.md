@@ -233,6 +233,12 @@ Avoid: text, subtitles, logos, visible faces, modern clothing, fast movement.
 - **Small drift:** one ring in the first frame, two rings at 0:04. The 0:04 frame is now the master.
 - **Lesson:** Kate chose this hand for all content. The frame at 0:04 is saved as `kate-hands` (`references/kate/kate-hands-master.png`) and the identity block was rewritten to match it (two rings, chain bracelet, camel rib-knit sleeve, no watch). Always add it as an ingredient (rule 11) and paste the block word for word.
 
+### 2026-12-06 · Reel "Open your windows. In December." (cosy, Sunday Reset No. 1) · Clip A
+- **First prompt (motion, method v4):** `The linen curtain moves gently in the cold air from the first frame. Camera stays still. ...`
+- **What went wrong:** the curtain moved strongly, as if an invisible hand pushed it. "Moves gently" alone isn't enough: Flow makes fabric the main action.
+- **Correction:** give the cause and the size: `a very soft breeze comes in through the open window; only the bottom hem sways a few centimetres, slowly and evenly; the top stays still` + `no billowing, no flapping, no fabric pulled or pushed, no hands`. Spare: the curtain hangs still, condensation trickles instead.
+- **Lesson (testing):** for fabric, hair or plants, name the **cause** (breeze), the **part** that moves and **how far** (a few centimetres), and ban billowing/flapping. Kate to confirm.
+
 ### New entry template
 ```
 ### YYYY-MM-DD · Reel "[hook]" ([lifestyle / hidden story])
