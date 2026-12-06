@@ -237,7 +237,9 @@ Avoid: text, subtitles, logos, visible faces, modern clothing, fast movement.
 - **First prompt (motion, method v4):** `The linen curtain moves gently in the cold air from the first frame. Camera stays still. ...`
 - **What went wrong:** the curtain moved strongly, as if an invisible hand pushed it. "Moves gently" alone isn't enough: Flow makes fabric the main action.
 - **Correction:** give the cause and the size: `a very soft breeze comes in through the open window; only the bottom hem sways a few centimetres, slowly and evenly; the top stays still` + `no billowing, no flapping, no fabric pulled or pushed, no hands`. Spare: the curtain hangs still, condensation trickles instead.
-- **Lesson (testing):** for fabric, hair or plants, name the **cause** (breeze), the **part** that moves and **how far** (a few centimetres), and ban billowing/flapping. Kate to confirm.
+- **v2 result:** the breeze fixed the strength, but **a hand appeared** and touched the curtain without moving it. The words `hands`, `pulled or pushed` in the prompt likely invited it (in Veo, a negative still puts the idea in the scene).
+- **Correction:** v3 says `The room is empty and quiet` and never names hands or pushing. Two-round rule applied: the spare (curtain still, condensation trickling) goes first.
+- **Lesson (testing):** for fabric, hair or plants, name the **cause** (breeze), the **part** that moves and **how far** (a few centimetres), and ban billowing/flapping. **Don't name hands, pushing or pulling in a motion prompt**, even as a "no": write `the room is empty` instead.
 
 ### New entry template
 ```
