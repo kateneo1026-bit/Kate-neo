@@ -60,7 +60,7 @@
 | Name | What it is (from the references) |
 |---|---|
 | `kate-window` (signature) | Wide wooden windowsill, brass lamp with a pleated cream shade (on), dried hydrangeas in a cream vase, chocolate chunky knit throw, speckled cream stoneware mug with a brown rim, worn brown leather book, rain on the glass, London terraced houses with chimney pots outside |
-| `kate-hands` | **Locked 2 Dec 2026:** `references/kate/kate-hands-master.png` (Kate's Flow frame). Fair skin with warm undertones, long slender fingers, medium almond nails in soft mocha-taupe brown, two thin plain gold rings (index + ring finger), a delicate thin gold chain bracelet, caramel-camel chunky rib-knit sleeve. Always use it as an ingredient. |
+| `kate-hands` | **Fair skin with warm undertones**, slim hands, five correctly formed fingers, mocha almond nails, thin gold ring on the right index finger, small gold watch with a brown leather strap, oatmeal/camel knit cuff. **Make this image first, check the hands carefully, and reuse it.** |
 | `kate-back` | Back view, fair skin, long chestnut hair in a low tortoiseshell claw clip, chocolate wool coat **or** brown blazer + skirt with dark tights, tan quilted shoulder bag, clear dome umbrella |
 | `kate-flat` | Walnut wood, linen curtains, cream bouclé chair, warm lamps at three heights, books, dried flowers |
 
@@ -129,4 +129,15 @@ If people appear in the background, write `blurred people with umbrellas walking
 | 2026-11-24 | Weekly review | 4-clip story reel (Stir-up) kept people in the first 3 s (52% skip) but lost them after. Aim for ~20 s and reveal the answer by second 8 | Testing |
 | 2026-12-01 | Weekly review | Carousel reached 7 people (~15 followers): carousels barely reach non-followers on a small account. Post the carousel the day after the strongest reel, with music, strongest hook on slide 1 | Testing |
 | 2026-12-01 | Weekly review | Reels with a famous hook + hidden history + practical visit line + "send this to a [person]" got 843–1,085 reach and real saves/shares; a moving story with no visit info (Notre-Dame bees) got hold but 0 saves | Testing (strong) |
+| 2026-12-03 | Reach collapse (Trafalgar 20 views, garland 6 views) | Two reels in a row with almost no non-followers = a distribution/eligibility problem, not a creative one. Run `distribution-health.md` first | Top rule (process) |
+| 2026-12-03 | Garland reel | A generic DIY lifestyle reel with a weak hook ("Your oven made this garland") and no place or hidden story breaks the account's series. Lifestyle must carry a hidden story or a real place | Testing |
+| 2026-12-03 | User's workflow | Edits in CapCut (clips + text + **music**), then Instagram (subtitles + post), reels ≤ 25 s. Risks: CapCut music on Instagram and CapCut's default ending/watermark. New rule: CapCut for cuts + text only; music added in Instagram; default ending off | Rule |
+| 2026-12-03 | Postman's Park clips (user) | Clip A: raindrops appeared **inside** (lampshade, vase). Say "rain only on the outside of the glass, everything inside is dry" | Rule |
+| 2026-12-03 | Postman's Park clips (user) | Clip A: Kate lifted the mug and put it down without drinking. Write one continuous, finished action ("brings it to her lips, out of frame, takes a sip") | Rule |
+| 2026-12-03 | Postman's Park clips (user) | The user doesn't like back views. Kate is shown only as hands, legs and lower body (POV) | Rule |
+| 2026-12-03 | Postman's Park clips (user) | Clip D: Kate sat in the rain. Outdoors in rain she holds a clear dome umbrella and stays dry. The tablets also showed fake lettering, so keep them far and out of focus | Rule |
+| 2026-12-04 | Daily review | Two reels on the same day (Trafalgar 10:39 + garland 17:59): the second got 6 views. Max **1 reel a day** | Rule |
+| 2026-12-04 | Hodge reel | When a historical animal appears next to Toffee, give it a different colour ("dark grey tabby, not ginger") so viewers don't confuse it with her | Rule |
+| 2026-12-04 | User | Evening reels (posted ~19:00) are set **at night**: dark window, lamp or candle light, street lamps outside. Time of day in the clips matches the posting time | Rule |
+| 2026-12-04 | User: "no prompt gives a good result" | ~330-word text-to-video prompts with several subjects and interactions fail on Veo 3.1 Lite. New method: image first (40–70 words) → Frames to Video (15–35 words), one subject per clip | Top rule (method v4) |
 

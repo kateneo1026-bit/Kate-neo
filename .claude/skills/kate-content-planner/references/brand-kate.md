@@ -1,16 +1,17 @@
 # Kate: brand bible
 
 ## Who Kate is
-- **Age:** 29 (Kate, 2 Dec 2026). **Lives:** a small rented flat in London (default; change here if the user decides otherwise).
+- **Age:** 26. **Lives:** a small rented flat in London (default; change here if the user decides otherwise).
 - **Personality:** quiet, observant, curious, a little nostalgic. She notices what others walk past.
   Calm, never loud. She doesn't show off; she *lets you in on something*.
 - **Tagline idea:** *"Quiet routines & hidden stories."*
+- **Her cat: Toffee**, a calm ginger tabby (white chest and paws, white-tipped striped tail, amber eyes; reference photo `assets/toffee-reference.jpg`). A recurring character in home scenes; identity block and rules in `lifestyle-bible.md`.
 - **Faceless:** the viewer *is* Kate (POV) or sees her from behind, her hands, her silhouette.
 - **AI character:** her bio says so openly (see compliance file). This builds trust; it doesn't hurt reach.
 
 ### Recognisable "Kate signatures" (keep identical in every Flow prompt)
 - **Skin:** fair with warm undertones, natural texture. **Write it in every prompt where her hands, legs or back show.** If you change it, change it in `cinematic-generation-standard.md` too.
-- Hands (**locked 2 Dec 2026**, image `references/kate/kate-hands-master.png`): slim with long slender fingers, **medium almond nails in soft mocha-taupe brown**, **two thin plain gold rings (index + ring finger)**, a **delicate thin gold chain bracelet**, **caramel-camel chunky rib-knit sleeve**. No watch.
+- Hands (v2, 3 Dec 2026): slim, **short almond nails in glossy dark chocolate brown**, **one thin gold ring on the right index finger**. Full look v2 and lifestyle formats: `lifestyle-bible.md`.
 - Hair (back view only): **long chestnut-brown hair in a low claw-clip bun**.
 - Clothes: **oversized camel knit jumper**, cream linen shirt, chocolate wool coat, ribbed brown socks.
 - Objects: a **speckled cream stoneware mug with a brown rim**, a **worn brown leather book/notebook**, a brass lamp with a pleated cream shade, dried hydrangeas, a chocolate chunky knit throw, a clear dome umbrella, a tan quilted shoulder bag.

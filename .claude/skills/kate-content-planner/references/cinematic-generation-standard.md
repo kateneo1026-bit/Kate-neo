@@ -1,5 +1,7 @@
 # Cinematic Generation Standard (Kate) · v3, set by the user on 22 Nov 2026
 
+> **4 Dec 2026:** full-length v3 prompts gave too many mistakes on free Veo 3.1 Lite. Keep these priorities and identity blocks, but write prompts with **`flow-image-first.md`** (image first, short prompts, one subject per clip).
+
 > **This is the master standard for every Google Flow video and image prompt.** It overrides older prompt advice.
 > Used by: `kate-content-planner` (this repo). Paste-ready block for the account skills
 > `kate-uncovers-video` and `kate-uncovers-weekly-plan` is at the bottom.
@@ -41,13 +43,16 @@ No morphing, no flickering, no duplicated people, no distorted hands, no floatin
 ## Kate identity block (MANDATORY whenever any part of Kate is visible)
 Flow cannot guess who Kate is. If the prompt doesn't describe her, Flow chooses for itself (see lesson 22 Nov: wrong skin tone, deformed hands).
 
-> **Hands / arms (updated 2 Dec, from Kate's saved Flow frame `references/kate/kate-hands-master.png`):** `one hand of Kate, a 29-year-old British woman with fair skin with warm undertones and natural skin texture, a slim hand with long slender fingers, five correctly formed fingers, medium-length almond nails painted a soft mocha-taupe brown, two thin plain gold rings (one on the index finger, one on the ring finger), a delicate thin gold chain bracelet, the cuff of an oversized caramel-camel chunky rib-knit jumper covering the wrist, exactly the same hand as in the reference image`
+> **Hands / arms:** `Kate, a 26-year-old British woman with fair skin with warm undertones and natural skin texture, slim hands with five correctly formed fingers, short almond nails in glossy dark chocolate brown, a thin gold ring on her right index finger, a small gold watch with a brown leather strap on her left wrist, the cuff of an oversized oatmeal knit jumper`
 >
-> **Back view:** `Kate, a slim 29-year-old British woman with fair skin, seen only from behind, long chestnut-brown hair in a low tortoiseshell claw clip, [outfit from brand-kate.md], no face visible`
+> **Back view: RETIRED by the user on 3 Dec 2026. Use POV (hands, legs, lower body) instead.** Old text, for reference only: `Kate, a slim 26-year-old British woman with fair skin, seen only from behind, long chestnut-brown hair in a low tortoiseshell claw clip, [outfit from brand-kate.md], no face visible`
 >
 > **Legs/POV:** `Kate's legs in dark straight-leg jeans / dark tights and brown leather ankle boots, seen from her own point of view`
 
 (Skin tone default = fair with warm undertones. The user can change it in `brand-kate.md`, and then it must change here too.)
+
+## Toffee, Kate's cat (when she appears)
+`Toffee, Kate's cat: a calm medium-sized ginger tabby cat with soft darker orange stripes, a white chest and white paws, amber eyes, a ringed striped tail with a white tip, natural cat anatomy with four legs and one tail`. Use the `kate-cat` reference image. Never near a flame. Never in historical scenes.
 
 ## Hands: rules (hands are the #1 failure in AI video)
 - **One hand** in frame when possible; two hands only if each has a clear job.
@@ -88,7 +93,7 @@ Write each prompt as one standalone paragraph (Flow doesn't remember the previou
 
 ## Example: Stir-up Sunday, clip A (rewritten after the failed generation)
 ```
-Vertical 9:16, 8-second shot. SCENE: a cosy London kitchen table on a rainy November evening, a cream ceramic mixing bowl full of dark sticky Christmas pudding mixture with raisins and candied peel. KATE: one hand of Kate, a 29-year-old British woman with fair skin with warm undertones and natural skin texture, slim hand with five correctly formed fingers, short almond nails painted mocha brown, a thin gold ring on her right index finger, the cuff of an oversized oatmeal knit jumper; her fingers are wrapped around a wooden spoon handle, thumb on top, stirring slowly in one direction; her other hand is out of frame. CAMERA: high angle at 45 degrees above the table, 50mm lens, shallow depth of field focused on the spoon and the hand, one movement: a very slow push-in. LIGHT: warm table lamp from the left and cool blue rainy window light from the right, natural falloff, realistic shadow depth, controlled highlights, no artificial glow. MATERIALS: aged walnut table with fine scratches, visible knit fibres, natural skin texture, glossy sticky mixture, a few grains of flour on the wood. ENVIRONMENT: a plain unlabelled candle jar flickering softly at the edge of frame, faint rain on the window. MOOD & COLOUR: quiet and cosy, chocolate brown, caramel, cognac and cream tones, natural contrast, realistic dynamic range. QUALITY: photographic realism, cinematic camera behaviour, fine detail, no plastic-looking textures. SOUND: ambient sound only: spoon against ceramic, soft rain. AVOID: no morphing, no flickering, no duplicated hands, no distorted hands, no extra fingers, no floating objects, no unnatural movement, no sudden exposure changes, no face visible, no text, no labels, no logos, no watermarks, no music, no speech.
+Vertical 9:16, 8-second shot. SCENE: a cosy London kitchen table on a rainy November evening, a cream ceramic mixing bowl full of dark sticky Christmas pudding mixture with raisins and candied peel. KATE: one hand of Kate, a 26-year-old British woman with fair skin with warm undertones and natural skin texture, slim hand with five correctly formed fingers, short almond nails in glossy dark chocolate brown, a thin gold ring on her right index finger, the cuff of an oversized oatmeal knit jumper; her fingers are wrapped around a wooden spoon handle, thumb on top, stirring slowly in one direction; her other hand is out of frame. CAMERA: high angle at 45 degrees above the table, 50mm lens, shallow depth of field focused on the spoon and the hand, one movement: a very slow push-in. LIGHT: warm table lamp from the left and cool blue rainy window light from the right, natural falloff, realistic shadow depth, controlled highlights, no artificial glow. MATERIALS: aged walnut table with fine scratches, visible knit fibres, natural skin texture, glossy sticky mixture, a few grains of flour on the wood. ENVIRONMENT: a plain unlabelled candle jar flickering softly at the edge of frame, faint rain on the window. MOOD & COLOUR: quiet and cosy, chocolate brown, caramel, cognac and cream tones, natural contrast, realistic dynamic range. QUALITY: photographic realism, cinematic camera behaviour, fine detail, no plastic-looking textures. SOUND: ambient sound only: spoon against ceramic, soft rain. AVOID: no morphing, no flickering, no duplicated hands, no distorted hands, no extra fingers, no floating objects, no unnatural movement, no sudden exposure changes, no face visible, no text, no labels, no logos, no watermarks, no music, no speech.
 ```
 
 ---
@@ -101,9 +106,10 @@ These two skills are synced from the user's Claude account. Edit them in Claude'
 ### Cinematic Generation Standard (mandatory, v3)
 Priorities: photographic realism; historically accurate details; beautiful but believable lighting; natural human movement; cinematic camera behaviour; consistency between scenes.
 Every prompt covers: 01 Lighting: physically motivated, natural falloff, realistic shadow depth, controlled highlights, no artificial glow. 02 Camera: position, lens, depth of field, one controlled movement. 03 Movement: natural body weight, believable walking rhythm, realistic hands, anatomically correct movement. 04 Materials: fabric fibres, natural skin texture, aged wood, imperfect surfaces, realistic reflections. 05 Environment: natural fire movement, subtle dust, atmospheric depth, environmental interaction. 06 Quality: photorealistic historical cinematography, fine detail, natural contrast, realistic dynamic range, no plastic textures. 07 Avoid: no morphing, no flickering, no duplicated people, no distorted hands, no floating objects, no unnatural movement, no sudden exposure changes.
-Kate identity (always when hands show): fair skin with warm undertones, slim hand with long slender fingers, medium almond nails in soft mocha-taupe brown, two thin plain gold rings (index + ring finger), a delicate thin gold chain bracelet, an oversized caramel-camel chunky rib-knit cuff; use the saved kate-hands frame as an ingredient; from behind: long chestnut-brown hair in a low tortoiseshell claw clip. Never show her face.
+Kate identity (always when hands, legs or back show): a 26-year-old British woman with fair skin with warm undertones, slim hands with five correctly formed fingers, short almond nails in glossy dark chocolate brown, a thin gold ring on the right index finger, a small gold watch with a brown leather strap, an oversized oatmeal knit cuff; from behind: long chestnut-brown hair in a low tortoiseshell claw clip. Never show her face.
 Hands: one hand, one slow action, describe the grip, 50mm medium close-up, no labels or text on objects.
 Consistency: same identity, outfit, props, time of day and light direction in every clip of a reel.
+Editing: edit in Instagram or Edits; if CapCut is used, remove the ending clip and any watermark; crop any visible Veo/Flow logo; music only from Instagram's library; reels 15-35 s. Reels with other apps' watermarks are not recommended to non-followers.
 ```
 
 ### Story rule for `kate-uncovers-weekly-plan` (matches kate-content-planner)
