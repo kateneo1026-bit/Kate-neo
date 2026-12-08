@@ -77,3 +77,10 @@ The examples are templates. Check every fact before you post.
 ## What the data says (1 Dec)
 - **Famous place + a fact people already know = likes, not sends** (Oxford "older than the Aztecs": 3.9% likes, 1 send). Before using a hook, ask: *"Have I seen this fact as a meme?"* If yes, find the deeper layer.
 - **A UK-only joke in the CTA** ("someone who calls it scraggly") keeps the test group British.
+
+## What the data says (8 Dec · Dennis Severs, "Don't speak in this house.")
+- The hook text worked (skip 42.7%, best), but **the voiceover read it again, then gave an address**: 65% gone by 7s. **Line 1 of the voiceover never repeats the screen text**: it gives the answer or the next layer.
+- A new fact every 3s; no name, address or date before second 10 unless it *is* the twist. **Pay the hook's promise before second 8.**
+- **Send CTA = a person + a plan or a problem** ("the person you'd take here", "your friend with the freezing flat"). An insult-joke ("someone who can't stay quiet") got 1 send.
+- Places you can visit: say it's open and **until when** (deadline = send now).
+- Candlelit cosy interiors brought **78.6% women** (first time): keep that look.
