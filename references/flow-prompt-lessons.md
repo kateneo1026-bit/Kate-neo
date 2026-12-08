@@ -36,6 +36,8 @@ This notebook records what I've learnt making Kate's reels with Google Flow (Veo
 21. **Hook text never on sky or a window (26 Nov).** Bright sky is as bad as bright lamps. Put the words on a calm, darker area (stone wall, ground, dark wood) **or** use Instagram/CapCut text with a soft dark background band. Check frame 1 on the phone at arm's length before posting.
 20. **A place cue** in the background (slate roofs and chimney pots, a lake, a lane, a church tower), softly out of focus but recognisable.
 21. **Fine rain:** `fine small raindrops and a few thin trickles on the glass, the view outside in focus, no reflections in the glass`.
+22. **Flames stay small (8 Dec).** "Bends strongly" / "wavers in the draught" made a tealight flare into a torch-sized flame. Write `the small flame, the same size as in the first frame, never grows` and add `flame growing, flare, fire` to the "no ..." list.
+23. **Before/after clips: make image B by editing image A (8 Dec).** "The same door as in the reference image" still gave a mirrored room, a new floor and a candle without its glass. Open image A and ask for **one change** only (`add ... ; keep everything else exactly the same`), then animate.
 
 ### Never
 - **"35mm film" or "grain"** in the prompt. It adds dust, black specks and fake date stamps (e.g. "9/13").
@@ -243,6 +245,13 @@ Avoid: text, subtitles, logos, visible faces, modern clothing, fast movement.
 
 - **v4 (Kate: "all versions for A and B are false"):** the **story logic** was wrong, not only the motion: clip A showed an open window *with* condensation and clip B a shut, dry window, the opposite of the voiceover. Rebuilt: A = shut window streaming with condensation (drops run), B = same window open, clear glass, steam from a mug drifting out. Curtain removed.
 - **Lesson:** before writing prompts, check each clip against the voiceover and real life: *"Does this picture show what the words say, in the right order, and could it happen?"* Show the problem first, then the fix.
+
+### 2026-12-08 · Reel "Your door lets winter in." (cosy, Helpful Home No. 1) · Clips A and B
+- **First prompts:** method v4, `content-plan/daily/2026-12-08-improved.md`.
+- **Clip A, what went wrong:** the image is good (door on the left, a line of light under the door, slippers, tealight in its glass). The animation starts with the flame upright, then it **flares into a big torch-like flame**, far bigger than the glass. It looks like a fire, not a draught.
+- **Clip B, what went wrong:** a nice draught excluder and a still flame, but **a different room**: the door on the right (mirrored), a glossy orange floor instead of pale matte oak, a modern door, a bare tealight with no glass. Cut after A, it jumps.
+- **Correction (v2):** A = same image, new motion with `the small flame, the same size as in the first frame, never grows`. B = **edit image A** (add the draught excluder, keep everything else), then animate.
+- **Lesson:** new rules 22 and 23.
 
 ### New entry template
 ```
