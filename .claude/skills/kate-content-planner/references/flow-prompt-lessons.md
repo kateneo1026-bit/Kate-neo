@@ -140,4 +140,5 @@ If people appear in the background, write `blurred people with umbrellas walking
 | 2026-12-04 | Hodge reel | When a historical animal appears next to Toffee, give it a different colour ("dark grey tabby, not ginger") so viewers don't confuse it with her | Rule |
 | 2026-12-04 | User | Evening reels (posted ~19:00) are set **at night**: dark window, lamp or candle light, street lamps outside. Time of day in the clips matches the posting time | Rule |
 | 2026-12-04 | User: "no prompt gives a good result" | ~330-word text-to-video prompts with several subjects and interactions fail on Veo 3.1 Lite. New method: image first (40–70 words) → Frames to Video (15–35 words), one subject per clip | Top rule (method v4) |
+| 2026-12-08 | Weekly review | 6 days without a reel because clips failed. Production must be simple enough to post on time: method v4, 3 clips per reel, make the next reel the day before, keep a 1-clip **backup reel** (Toffee) ready | Rule |
 
