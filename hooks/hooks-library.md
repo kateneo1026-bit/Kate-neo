@@ -1,5 +1,7 @@
 # Hook library: hidden stories
 
+> **Hook text on screen (Kate's rule, 28 Nov): one phrase of 4–5 words** that opens a curiosity gap (a question or a half-told secret), e.g. *"Diagon Alley is hiding something."* (best reel: 371 views in 2.5h, 6 saves) · *"Poor monks built this?"* · *"Porto is hiding something."* The full sentence (year, number, twist) goes in the **voiceover** and the caption, never on screen. Frame 1 must show the thing the words point to.
+
 There are 30 formulas to reuse. Fill in the blanks [ ] with your own place, and say or show the hook in the **first 2 seconds**.
 Tip: put the hook as text on screen **and** say it in the voiceover. Start on movement (a door opening, steam from a coffee, footsteps).
 
@@ -65,4 +67,20 @@ The examples are templates. Check every fact before you post.
 **Send test:** before using any hook, ask "Would someone send this to a friend with 'look at this'?" If not, find a stronger twist. (24 Nov: 8 of 9 reels stopped at ~120 views with 0 sends; the one with a send reached 431.)
 
 ---
-**Make your own:** strange detail + specific place + a reason to keep watching. Keep it to 12 words or fewer.
+**Hook text on screen (Kate's rule, 28 Nov): one phrase of 4–5 words** that opens a curiosity gap (a question or a half-told secret), e.g. *"Diagon Alley is hiding something."* (best reel: 371 views in 2.5h, 6 saves) · *"Poor monks built this?"* · *"Porto is hiding something."* The full sentence (year, number, twist) goes in the **voiceover** and the caption, never on screen. Frame 1 must show the thing the words point to.
+
+**Make your own:** strange detail + specific place + a reason to keep watching. The formulas above are for the voiceover; shorten them to 4–5 words for the screen.
+
+## Pop culture + a real UK place (added 27 Nov, from the big travel reels)
+34. **"London's real [famous film or book place] [impossible fact]."** e.g. "London's real Diagon Alley hides a Roman ruin in a barber's basement." The fiction gives people the reason to send it; the real place passes the go-there test. See `reviews/competitors-2026-11-27.md`.
+
+## What the data says (1 Dec)
+- **Famous place + a fact people already know = likes, not sends** (Oxford "older than the Aztecs": 3.9% likes, 1 send). Before using a hook, ask: *"Have I seen this fact as a meme?"* If yes, find the deeper layer.
+- **A UK-only joke in the CTA** ("someone who calls it scraggly") keeps the test group British.
+
+## What the data says (8 Dec · Dennis Severs, "Don't speak in this house.")
+- The hook text worked (skip 42.7%, best), but **the voiceover read it again, then gave an address**: 65% gone by 7s. **Line 1 of the voiceover never repeats the screen text**: it gives the answer or the next layer.
+- A new fact every 3s; no name, address or date before second 10 unless it *is* the twist. **Pay the hook's promise before second 8.**
+- **Send CTA = a person + a plan or a problem** ("the person you'd take here", "your friend with the freezing flat"). An insult-joke ("someone who can't stay quiet") got 1 send.
+- Places you can visit: say it's open and **until when** (deadline = send now).
+- Candlelit cosy interiors brought **78.6% women** (first time): keep that look.

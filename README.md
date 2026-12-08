@@ -6,7 +6,9 @@ Ce dépôt sert à planifier le compte Instagram **Kate** en quelques minutes pa
 
 | Fichier | À quoi il sert |
 |---|---|
-| `.claude/skills/weekly-plan/` | Crée le plan de la semaine : 3 reels, 2 carrousels et 3 stories par jour |
+| `content-plan/strategy-5k.md` | **La stratégie jusqu'à 5 000 abonnés** : 10 reels par semaine (cosy lun–jeu 18:00 ; ven–dim 10:00 cosy + 18:00 histoire cachée), objectifs, affiliation |
+| `content-plan/daily/AAAA-MM-JJ-plan.md` | **Le plan de chaque jour** : reels, prompts Flow, voix ElevenLabs, légendes, 3 stories, checklist |
+| `.claude/skills/weekly-plan/` | Crée le plan de la semaine (format 5k) et un fichier par jour |
 | `.claude/skills/weekly-review/` | Analyse tes résultats et te dit quoi refaire, quoi arrêter, puis propose la semaine suivante |
 | `.claude/skills/daily-review/` | Chaque matin : analyse les chiffres d'hier, améliore le post du jour et te donne ta checklist |
 | `hooks/hooks-library.md` | 30 formules d'accroche réutilisables |

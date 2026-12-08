@@ -37,3 +37,7 @@ Then follow `.claude/skills/weekly-plan/SKILL.md` to create next week's plan, us
 
 ## 5. In chat
 Give Kate a short summary: best post, 3 repeats, the things to stop, and the link to the new plan file.
+
+
+## Strategy until 5k (since 2 Dec 2026)
+Read `content-plan/strategy-5k.md` before the review. Fill its **weekly score card** (new followers, follows / sends / saves per 1,000 views, reels past ~120, cosy avg watch %, skip rate, UK + Europe %, story viewers / followers, BROWN comments and link clicks), compare with the **road-to-5,000** targets, and apply the **decision rules** (cosy vs hidden follows per 1,000 views over 2 weeks; drop the weakest series; test another post time). Report **cosy reels and hidden stories separately**, and the affiliate progress (programmes approved, clicks, first sales). The next plan uses the 10-reel format and its daily plan files (`weekly-plan` skill).
