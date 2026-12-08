@@ -252,6 +252,7 @@ Avoid: text, subtitles, logos, visible faces, modern clothing, fast movement.
 - **Clip B, what went wrong:** a nice draught excluder and a still flame, but **a different room**: the door on the right (mirrored), a glossy orange floor instead of pale matte oak, a modern door, a bare tealight with no glass. Cut after A, it jumps.
 - **Correction (v2):** A = same image, new motion with `the small flame, the same size as in the first frame, never grows`. B = **edit image A** (add the draught excluder, keep everything else), then animate.
 - **Lesson:** new rules 22 and 23.
+- **B v2 (14:08):** same room as A ✅, flame small ✅, but the image-to-video turned the edit into **a draught excluder sliding into place by itself** (no hand). Fix: trim to the last still seconds, or v3 with Kate's hand (first frame = the 0:07 frame, one hand presses it against the door). **Lesson:** an object that changes place needs a hand, or ask for `the draught excluder stays still from the first frame`.
 
 ### New entry template
 ```
