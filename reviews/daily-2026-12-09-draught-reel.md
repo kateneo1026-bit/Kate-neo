@@ -45,3 +45,35 @@ No cliff anywhere: each beat (look under the door → hand puts the candle → f
 3. 💾 **A save needs a reason to come back**: a list ("3 places your heat escapes"), a number, a product, or the 📍 how-to. A 2-second tip is watched, not saved.
 4. 📤 A send CTA must match the people who'll see it. It can only work after the UK anchor has done its job.
 5. Reach without sends = watch time. It's good news for hooks, not for growth: judge a reel by **follows per 1,000 views** and **UK share**, not views.
+
+---
+
+## Second pass (9 Dec, Kate asked for a deeper look)
+
+### Extra reads from the screenshots
+- **When it grew:** ~120 at 2h (UK evening, the test group) → climbed from ~4h to ~12h = **22:00–06:00 UK = 03:30–11:30 India**. It went flat at ~13h, just as UK mornings started. So the push came from the Indian morning, and it stopped when that batch gave 0 sends. The UK never got a second test.
+- **1.26 views per viewer:** a 14s loop that gets re-watched. Instagram counts that as watch time. That is why it was pushed with no sends at all.
+- **Explore 27.6%** = Instagram put it in an *interest* cluster ("aesthetic home", women 25–34), not a *place* cluster. Hidden stories with a London anchor come from the Reels tab + UK.
+- **Like rate 0.3%** on 1,306 views: people watched it but didn't care about it. Watch time with no feeling = no follows.
+
+### Cosy vs hidden (last 2 reels)
+| | Views | UK | Score | Follows /1k |
+|---|---|---|---|---|
+| 🟤 Draught (cosy) | 1,306 | 8% | 0.31 | 0.8 |
+| 🕯️ Dennis Severs (hidden) | 154 | 28% | 3.9 | 6.5 |
+Cosy = reach engine (retention). Hidden = follow engine (UK + send reason). The goal is a reel with both.
+
+### Today's plan (hot water bottle, Penkala) checked against every lesson
+| Lesson | Today's plan | Status |
+|---|---|---|
+| 4 beats, new info every ~3s (9 Dec) | 2 clips, 15s, reveal at 6s | ❌ too few beats |
+| VO line 1 never repeats the hook (8 Dec) | "Your hot water bottle was invented… by a pen maker" = the hook again | ❌ |
+| One hand action = retention (9 Dec) | Cocoa / objects only, no hand | ⚠️ |
+| UK anchor in frame 1 (9 Dec) | Hot water bottle = very British ✅, but the story is Zagreb | ⚠️ add a UK cue |
+| Save reason = a list / number / how-to (9 Dec) | None in the reel (the tip is in the 12:30 Story) | ❌ |
+| Not a meme fact (1 Dec) | Penkala is not widely known ✅ ("first ever" is debated [check]) | ✅/⚠️ |
+| Send CTA = a person + a problem (8 Dec) | "whoever steals your hot water bottle" | ✅ ok |
+| Frame 1 proves the hook (rule 20) | A bottle on a bed doesn't say "pen" | ⚠️ |
+| Auto-captions off ("Got", 9 Dec) | – | reminder |
+
+**Strongest fix idea (waiting for Kate's OK):** the **date flower** moulded into the neck of every UK hot water bottle (British Standard BS 1970: the wheel shows the year and month it was made; replace it after about 2 years [check]). It's British, it's a hidden detail, it's a save ("check yours tonight") and a send ("send this to whoever still uses their gran's"). Penkala stays as the twist.
