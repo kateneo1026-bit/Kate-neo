@@ -84,3 +84,9 @@ The examples are templates. Check every fact before you post.
 - **Send CTA = a person + a plan or a problem** ("the person you'd take here", "your friend with the freezing flat"). An insult-joke ("someone who can't stay quiet") got 1 send.
 - Places you can visit: say it's open and **until when** (deadline = send now).
 - Candlelit cosy interiors brought **78.6% women** (first time): keep that look.
+
+## What the data says (9 Dec · draught test, "Your door lets winter in.")
+- **Retention solved:** 4 beats + one hand action + new info every ~3s + VO never repeating the hook = skip 33.3% (best), 64% watched, 26% to the end. Keep this build for every reel.
+- **But 1,306 views went 55.7% India, 8.3% UK, 0 sends, 1 follow.** Universal home visuals (door, slippers, candle) = the global "cosy home" pool, like the Notre-Dame bees. **The UK anchor rule applies to cosy reels too:** frame 1 or the hook carries something only Brits recognise (British letterbox, radiator under a sash window, terraced street, "UK flats", "£").
+- **A 2-second tip is watched, not saved.** A save needs a list, a number, a product or a 📍 how-to.
+- Judge a reel by follows per 1,000 views and UK share, not by views.
