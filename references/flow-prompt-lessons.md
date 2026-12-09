@@ -38,6 +38,7 @@ This notebook records what I've learnt making Kate's reels with Google Flow (Veo
 21. **Fine rain:** `fine small raindrops and a few thin trickles on the glass, the view outside in focus, no reflections in the glass`.
 22. **Flames stay small (8 Dec).** "Bends strongly" / "wavers in the draught" made a tealight flare into a torch-sized flame. Write `the small flame, the same size as in the first frame, never grows` and add `flame growing, flare, fire` to the "no ..." list.
 23. **Before/after clips: make image B by editing image A (8 Dec).** "The same door as in the reference image" still gave a mirrored room, a new floor and a candle without its glass. Open image A and ask for **one change** only (`add ... ; keep everything else exactly the same`), then animate.
+24. **Policy filter: hand + bed = blocked (9 Dec).** Image A (Kate's hand holding a "rubber" hot water bottle "on a bed", with "29-year-old woman" in the hand block) failed with *"might violate our policies"*. In hand clips: **never a bed, sheets or bedroom**, never "rubber", "gripping", "squeeze"; put the action on a table, worktop or windowsill; in the hand block write `one hand` (drop the age and "woman": the ingredient image carries the look). Beds are fine in clips with only objects or Cocoa. If it still fails: shorten the prompt, remove the hand and retry once.
 
 ### Never
 - **"35mm film" or "grain"** in the prompt. It adds dust, black specks and fake date stamps (e.g. "9/13").
@@ -264,6 +265,12 @@ Avoid: text, subtitles, logos, visible faces, modern clothing, fast movement.
 - Final prompt ✅: ...
 - Lesson: ... (if it's a new rule, add it to "Rules that work")
 ```
+
+### 2026-12-09 · Reel "That flower isn't decoration." (cosy, hot water bottle) · Image A
+- **First prompt:** Image A in `content-plan/daily/2026-12-09-improved.md` (v1): Kate's hand block (29-year-old British woman) + "holds a plain matte caramel-brown rubber hot water bottle… gripping its body" + "on a bed with creased cream linen sheets".
+- **What went wrong:** Flow refused it: "This generation might violate our policies" (not charged).
+- **Correction (v2):** moved to the oak kitchen worktop by the kettle, "rubber" and "gripping" removed, hand block shortened to `one slim hand` + nails, rings, bracelet, knit cuff, the age and "woman" removed.
+- **Lesson:** rule 24.
 
 ### 2026-11-29 · Reel "St Pancras was built for beer" (hidden story, St Pancras)
 - **First prompts:** v1 in `content-plan/daily/2026-11-29-improved.md`, written from Kate's screenshots but with short descriptions.
