@@ -48,6 +48,7 @@ If Kate says something feels wrong, also check: the share of views from follower
 4. **Stories always follow `content-plan/stories-rule.md`:** format (image or video), a ready-to-use prompt (Flow for video, Gemini for image), the text on screen, and a spare prompt for every video.
 
 ## Step 4: Save (never overwrite the original)
+- **Copy-paste rule (Kate, 9 Dec):** every prompt, the ElevenLabs script, the caption and the hashtags go in their own complete code block. No placeholders ([HAND BLOCK], "same as above"): paste the hand, Cocoa and set blocks in full.
 - Save the improved version to `content-plan/daily/YYYY-MM-DD-improved.md` (today's date).
 - At the top, put a small table with columns **Before → After** (hook, topic, format) and a one-line reason.
 - Then the full improved post: hook, script, caption, hashtags, CTA, Flow prompts (if any), and today's 3 Stories.
@@ -55,6 +56,7 @@ If Kate says something feels wrong, also check: the share of views from follower
 - If the hook, topic or type changed, update today's row in `tracking/results.csv` (`type`, `topic`, `hook` only). If a planned post moves to another day, move its row too.
 
 ## Step 5: Reply in chat (short, for a phone)
+0. After the short summary, give **today's copy-paste version** in chat: one code block per Flow/Gemini prompt (in clip order), the ElevenLabs script, the caption + hashtags, and each story's text + prompt.
 1. Yesterday in 3 lines: ✅ worked · ❌ didn't · 👉 lesson
 2. Today's change in 1–2 lines (new hook) + the file path
 3. Finish with this checklist **in French**:

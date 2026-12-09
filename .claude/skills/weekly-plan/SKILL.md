@@ -5,6 +5,8 @@ description: Generate next week's Instagram plan for the "Kate" account (Quiet d
 
 # Weekly plan for "Kate"
 
+> **Copy-paste rule (Kate, 9 Dec):** every prompt, script, caption and hashtag set goes in its own complete code block, with no placeholders ([HAND BLOCK], "same as above"): paste the hand, Cocoa and set blocks in full.
+
 ## The account
 - **Name:** Kate. **Bio:** "Quiet days and Hidden stories"
 - **Niche:** brown lifestyle (warm brown aesthetic: coffee, wood, linen, old stone, soft light) + hidden stories about UK and European places (cafés, old buildings, hotels, restaurants, streets, food)
