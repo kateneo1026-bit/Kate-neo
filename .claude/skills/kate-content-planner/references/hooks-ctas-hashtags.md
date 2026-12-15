@@ -14,6 +14,7 @@
 | Secret + famous name (**proven 19 Nov**: best watch time) | "A [king/writer/queen] had a secret [door/room/table] in this [place]." | "A king had a secret door built in this London restaurant." |
 | Pop culture → hidden history (**proven 28 Nov**: 1,085 reach, 13 saves, 9 shares) | "London's real [film place] hides a [historic thing] in a [ordinary place]." | "London's real Diagon Alley hides a Roman ruin in a barber's basement." |
 | Built for something else (**proven 29 Nov**: 843 reach, 6 saves) | "[Famous place]: built for [unexpected thing]." | "St Pancras: built for beer." |
+| Pain + instant test (**proven 8 Dec**: 1,028 reach, 34% skip) | "Is your [home problem]? Try the [10-second] [test]." | "Is your flat always cold? Try the 10-second candle test." |
 | The story may not be true | "This [famous thing]'s [founder/origin] may never have existed." | "This Bath bun's famous baker may never have existed." |
 
 **Never open with a diary line** ("6:40 a.m. …", "My Sunday…"): 82% skipped it (review 24 Nov).
